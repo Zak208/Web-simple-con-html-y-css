@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/cart.js" defer></script>
+    <script src="assets/js/products.js" defer></script>
+    <script src="assets/js/wishlist.js" defer></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-on-surface": "#2f3133",
+              "surface-tint": "#c2caaf",
+              "on-surface-variant": "#c6c7bd",
+              "primary-fixed-dim": "#c2caaf",
+              "tertiary": "#ffb693",
+              "outline-variant": "#464840",
+              "on-error-container": "#ffdad6",
+              "surface-container-lowest": "#0c0e10",
+              "on-secondary": "#422c05",
+              "secondary": "#e5c18c",
+              "primary": "#c2caaf",
+              "on-secondary-container": "#d3b07d",
+              "outline": "#909188",
+              "surface-dim": "#121416",
+              "on-tertiary-fixed": "#351000",
+              "on-tertiary-container": "#ff9159",
+              "on-secondary-fixed": "#281800",
+              "surface-bright": "#37393b",
+              "surface-container-low": "#1a1c1e",
+              "on-primary-fixed": "#171e0d",
+              "background": "#121416",
+              "surface": "#121416",
+              "inverse-primary": "#5a614b",
+              "on-background": "#e2e2e5",
+              "error-container": "#93000a",
+              "error": "#ffb4ab",
+              "on-tertiary": "#561f00",
+              "secondary-fixed": "#ffddaf",
+              "tertiary-fixed": "#ffdbcc",
+              "secondary-container": "#5b4219",
+              "primary-fixed": "#dee6ca",
+              "on-tertiary-fixed-variant": "#7a3000",
+              "inverse-surface": "#e2e2e5",
+              "on-primary-fixed-variant": "#424935",
+              "surface-variant": "#333537",
+              "tertiary-fixed-dim": "#ffb693",
+              "on-primary-container": "#a9b197",
+              "on-primary": "#2c3320",
+              "secondary-fixed-dim": "#e5c18c",
+              "on-surface": "#e2e2e5",
+              "primary-container": "#3d4430",
+              "tertiary-container": "#722c00",
+              "surface-container-highest": "#333537",
+              "on-secondary-fixed-variant": "#5b4219",
+              "surface-container-high": "#282a2c",
+              "on-error": "#690005",
+              "surface-container": "#1e2022"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "0px"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.cordura-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAJqzeGDWQKl9syLN3mYDHsAjef5SRtHgeKF-gNCWY1yfXXSIF6CRs0Zw96AKumS1UWk9dDDd_FYqryuV04dcpqO0YSXvi2svDpMgarrmv_9OEx6FWB7F8pBmTI5AMVLXd5IcfszDTWIwYc9rQIHxolpRkYzaaIjJ-JyQrMEECKs0mKp6Hxs6hB1uQe9UyxqeRrT4xjWc67ijORkm9B8EFccGaQGqobn4NHjj1ZVXoe_3ZNM4tF4EjbcLoFSTCZe6ifVd3Uj428fUk);
+    opacity: 0.03
+    }
+.hide-scrollbar::-webkit-scrollbar {
+    display: none
+    }
+.hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none
+    }</style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-tertiary selection:text-on-tertiary overflow-x-hidden">
+    <div class="noise-overlay fixed inset-0 pointer-events-none z-[100]"></div>
+    <div id="main-header"></div>
+
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[614px] flex items-end px-8 pb-12 overflow-hidden bg-surface-container-low">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover grayscale opacity-40" data-alt="Soldados tácticos en operación nocturna con equipo avanzado" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzE_00gbKIeUX4Lsj8dyBrIIJZStJdHP3YTCgLJrYkPxdXITlOaM5GGjCmuy8IkPne1gIzWp8ZnkE_zgbWq1Awb1JKoQx6LUDUj9dTtJzX_BEpFLWSl7Hb9CMPT0S7KVoJ5lD9-1NNtdDdkZ-24dIDAumGvDRTnks_0Z1g-C2O5L9hjpRjnsnuiVvG-RBo1g-Py-B4GUOSG1U4cSFagU_QWC3yAwyTTTPhPu8oYXNgXaXsd-ORphIoHgiOnQqqD1hSUmPR014QyAw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-4xl">
+<span class="inline-block bg-tertiary text-on-tertiary px-3 py-1 text-[10px] font-bold tracking-[0.2em] uppercase mb-4">CANAL OPERATIVO</span>
+<h1 class="text-6xl md:text-8xl font-black font-headline tracking-tighter leading-none text-on-surface mb-4">ESPACIO COMUNIDAD</h1>
+<p class="text-secondary font-medium tracking-wide max-w-xl uppercase text-sm border-l-2 border-secondary pl-4">
+                    EL PUNTO DE ENCUENTRO PARA ESPECIALISTAS. COMPARTE TU EQUIPAMIENTO, ANALIZA TÁCTICAS Y CONECTA CON EL NEXO.
+                </p>
+</div>
+</section>
+<!-- User Setups / Gallery - Bento Grid -->
+<section class="px-8 py-20 bg-background">
+<div class="flex justify-between items-end mb-12 border-b border-outline-variant/30 pb-6">
+<div>
+<h2 class="text-4xl font-black font-headline tracking-tight uppercase">SETUPS RECIENTES</h2>
+<p class="text-on-surface-variant font-label text-sm uppercase tracking-widest mt-2">EQUIPAMIENTO VALIDADO POR OPERADORES</p>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-3 font-bold text-xs uppercase tracking-widest hover:bg-surface-container-highest transition-all">
+                    SUBIR MI SETUP
+                </button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4 auto-rows-[300px]">
+<!-- Item 1 - Large Vertical -->
+<div class="md:col-span-2 md:row-span-2 bg-surface-container-high relative group overflow-hidden">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Fusil de asalto personalizado sobre mesa de taller táctico" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwi-mdbi7bzoTzoTZ9fWj9m_ZHAu5xb0mu6ZgcyPOfbRR29dpTGH1ePukp5bzyz7rcOl-nvF70UUBVwGDMzeO9fkgwNIyabQnRtp59l-zjb0k3qKrvCHm9glL2KhwlJqDWzcXGuDMhlmDzdzBiSF10y--kQFo50QaDTR97Wwk870ncVx71UDghwdbcF1nHksKFFFjKoGdQkjoMpauK06RrXHa4ICJU76WjmmoukX-5wn-QSYzQ4P4HiEymV04_uJsJOq5-fvzh1t0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-8">
+<span class="text-tertiary text-[10px] font-bold tracking-widest uppercase mb-2">OPERADOR: ALPHA-ONE</span>
+<h3 class="text-2xl font-black font-headline text-white leading-tight uppercase">PROYECTO: GHOST RECON M4</h3>
+<div class="flex gap-4 mt-4 text-[10px] text-on-surface-variant uppercase font-bold">
+<span>PESO: 3.2KG</span>
+<span>FPS: 345</span>
+</div>
+</div>
+</div>
+<!-- Item 2 - Horizontal -->
+<div class="md:col-span-2 bg-surface-container-high relative group overflow-hidden">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Casco táctico con visión nocturna y parches de moral" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7AskDP5ERmIgwUEODrTZ6NNbL2852qBzWR4tzYKQMK8Pg5Vd8hF_MQq24xGxLj9_BrxsxJ6BCTZEeCSXIWs9ZMvHQjxJNt7nuALis3PcwRn0XxssPxrNuYPRMkODs58wAwjcePuyVt8gkIbdmJxZB4CgHYuYh9SXcQtEihaQgymAInz2SJ9rpZgcYI-kVZ5NeSwDJg5_MNvcR_nfz6Gw44-TAR-MhqGI8LxcZughLeCR7q59AcKK8gD-fmNPEZqcUTbbnA8xC6As"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6">
+<span class="text-tertiary text-[10px] font-bold tracking-widest uppercase mb-1">EQUIPO DE CABEZA</span>
+<h3 class="text-xl font-bold font-headline text-white uppercase">FAST HELMET SETUP</h3>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="bg-surface-container-high relative group overflow-hidden">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Botas tácticas y pantalones de camuflaje en terreno boscoso" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAC2mGZPcfBQmkX4SdNNPVo67TMqZtgAeHLteKE_X9iiCNUoNi4yN9MSH-UyV1jD_vIkpuXXrOz1IaMyNpy14YaG3GgXfNjZ6HDkchAS0aRwH8zht_xyydgUb7zbPP_0CHd8DzxvzKcas_QykC7h9TnDAPgsKUpktRjuTJ6mE3Xu7hlszAIVK5CLHT0TyA1x8FqavBGX-nbFQ3B_TA0zZ7WN5Oz-fzya5gQopAEd78poVftJ7NGuKR7vkuWoEYv0gDjLDJiRfPvevY"/>
+<div class="absolute inset-0 bg-black/40 group-hover:bg-transparent transition-all"></div>
+</div>
+<!-- Item 4 -->
+<div class="bg-surface-container-high relative group overflow-hidden">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Pistola secundaria en funda rígida de cinturón" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBroT2a0m7RnAZtkl5s93iETtUTx-8msDJw9NCLL-4jvCI_zMak1EtM4ItuAUwxGxTZyuWstJr2BWgiXg-ni4sVy6_xNjKNnvmbAHloqnAlPuJuI2h2GIxouCvJeiiHpkhDRBHrPLJ1viDZ2JUMvP7rHHjNaF4EsUmywEHGpqFoOk2NqO4XuxMikA3nbel0uzkYoWus9vH2pLJoM-7dpHrpl-CuVoZbWYAGLrI7Nf_kRJq9uDKs5UKFxQC2Q5_yuGPsIZ3xhbg-sw8"/>
+</div>
+</div>
+</section>
+<!-- Community Feedback / Chat Section -->
+<section class="px-8 py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Left: Stats & Rating -->
+<div class="lg:col-span-4 flex flex-col gap-8">
+<div class="bg-surface-container-high p-8 border-l-4 border-tertiary">
+<h2 class="text-3xl font-black font-headline tracking-tighter uppercase mb-2">ESTADO DEL NEXO</h2>
+
+<div class="flex items-center gap-4 my-6">
+<span class="text-6xl font-black text-tertiary">4.9</span>
+<div>
+<div class="flex text-tertiary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">BASADO EN 1,240 RESEÑAS</p>
+</div>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed uppercase font-label">
+                            Nuestra comunidad valora la precisión, la durabilidad y el soporte técnico especializado de Nexus Airsoft.
+                        </p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container p-6">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">EN LINEA</p>
+<p class="text-2xl font-black text-primary font-headline" id="online-stats">--</p>
+</div>
+<div class="bg-surface-container p-6">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">MISIONES</p>
+<p class="text-2xl font-black text-primary font-headline" id="mission-stats">--</p>
+</div>
+</div>
+</div>
+<!-- Right: "Chat" Reviews -->
+<div class="lg:col-span-8 flex flex-col gap-6">
+<div class="flex items-center justify-between bg-surface-container-highest p-4 border-b border-outline-variant/20">
+<div class="flex items-center gap-3">
+<span class="w-3 h-3 bg-tertiary rounded-full animate-pulse"></span>
+<span class="text-xs font-black uppercase tracking-widest">FEEDBACK EN TIEMPO REAL</span>
+</div>
+<span class="text-[10px] font-label text-on-surface-variant uppercase">ACTUALIZADO: HACE 2 MIN</span>
+</div>
+<div class="space-y-4 max-h-[600px] overflow-y-auto pr-4 hide-scrollbar" id="reviews-container">
+    <div class="py-12 text-center text-outline uppercase tracking-widest text-xs border border-dashed border-outline-variant/20 italic">
+        Esperando transmisiones del frente... Las reseñas aparecerán aquí cuando los operadores informen.
+    </div>
+</div>
+<!-- Input Area -->
+<div class="mt-4 bg-surface-container-high p-4 flex gap-4 items-center">
+<input class="flex-1 bg-surface-container border-none focus:ring-1 focus:ring-secondary text-sm font-label uppercase tracking-wider h-12 px-4 placeholder:text-outline-variant" placeholder="ESCRIBE TU RESEÑA O PREGUNTA..." type="text"/>
+<button class="bg-tertiary text-on-tertiary h-12 px-8 font-black text-xs uppercase tracking-[0.2em] flex items-center gap-2 hover:brightness-110 transition-all">
+                            ENVIAR <span class="material-symbols-outlined text-sm">send</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-8 bg-surface-container-highest flex flex-col items-center text-center relative overflow-hidden">
+<div class="cordura-texture absolute inset-0"></div>
+<div class="relative z-10 max-w-2xl">
+<h2 class="text-4xl font-black font-headline tracking-tighter uppercase mb-6">¿LISTO PARA UNIRTE AL NEXO?</h2>
+<p class="text-on-surface-variant mb-10 font-label uppercase text-sm tracking-widest">RECIBE ALERTAS DE DROPS EXCLUSIVOS Y ACCESO A EVENTOS MILSIM ANTES QUE NADIE.</p>
+<div class="flex flex-col md:flex-row gap-4 justify-center">
+<button class="bg-tertiary text-on-tertiary px-10 py-4 font-black text-sm uppercase tracking-[0.15em]">REGISTRARSE AHORA</button>
+<button class="border-2 border-primary text-primary px-10 py-4 font-black text-sm uppercase tracking-[0.15em] hover:bg-primary hover:text-on-primary transition-all">VER GUÍAS TÁCTICAS</button>
+</div>
+</div>
+</section>
+</main>
+    <div id="main-footer"></div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Simular contador de operadores y misiones
+            const online = document.getElementById('online-stats');
+            const missions = document.getElementById('mission-stats');
+            
+            if (online) online.innerText = "0";
+            if (missions) missions.innerText = "0";
+            
+            // Simular llegada de reseñas (opcional, dejamos el placeholder por ahora)
+        });
+    </script>
+</body></html>
+

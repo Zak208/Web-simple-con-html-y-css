@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Contacto | NEXUS AIRSOFT</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/main.js"></script>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-tertiary flex flex-col min-h-screen">
+    <div id="main-header"></div>
+    
+    <main class="flex-grow pt-40 pb-20 px-8 max-w-5xl mx-auto w-full">
+        <!-- Hero Section -->
+        <header class="text-center mb-20 animate-fade-in">
+            <h1 class="font-headline text-6xl md:text-8xl font-black text-on-surface mb-6 uppercase tracking-tighter leading-none">CANAL DE COMUNICACIÓN</h1>
+            <p class="text-on-surface-variant text-lg max-w-2xl mx-auto uppercase tracking-widest font-black text-[10px]">Asistencia táctica de Grado 1 para operadores de NEXUS</p>
+        </header>
+
+        <!-- Direct Channels -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-24">
+            <div class="bg-surface-container p-10 border-l-4 border-primary transition-transform hover:-translate-y-1">
+                <span class="material-symbols-outlined text-primary text-4xl mb-6">headset_mic</span>
+                <h2 class="font-headline font-black text-2xl text-on-surface uppercase mb-4">Soporte Operativo</h2>
+                <p class="text-on-surface-variant text-sm leading-relaxed mb-6">Para incidencias técnicas con réplicas GBB o sistemas de propulsión HPA.</p>
+                <div class="flex flex-col gap-2">
+                    <span class="text-xs font-mono text-outline uppercase tracking-widest">EMAIL: support@nexus-ops.com</span>
+                    <span class="text-xs font-mono text-outline uppercase tracking-widest">TEL: +34 900 800 700</span>
+                </div>
+            </div>
+            <div class="bg-surface-container p-10 border-l-4 border-secondary transition-transform hover:-translate-y-1">
+                <span class="material-symbols-outlined text-secondary text-4xl mb-6">local_shipping</span>
+                <h2 class="font-headline font-black text-2xl text-on-surface uppercase mb-4">Logística y Envíos</h2>
+                <p class="text-on-surface-variant text-sm leading-relaxed mb-6">Consultas sobre estados de despacho internacional y protocolos de aduanas.</p>
+                <div class="flex flex-col gap-2">
+                    <span class="text-xs font-mono text-outline uppercase tracking-widest">EMAIL: logistics@nexus-ops.com</span>
+                    <span class="text-xs font-mono text-outline uppercase tracking-widest">SECTOR: Alpha-7 (Madrid)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Support Ticket (New Section) -->
+        <section class="mb-24 bg-surface-container-low border border-outline-variant/10 p-12 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 -mr-32 -mt-32 rounded-full blur-3xl"></div>
+            <div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="font-headline font-black text-3xl text-on-surface uppercase mb-4">Apertura de Ticket</h2>
+                    <p class="text-on-surface-variant text-sm mb-8 leading-relaxed">Si no has podido resolver tu duda a través de nuestros canales directos, inicia un informe formal de asistencia. Nuestro personal lo revisará en el siguiente ciclo operativo.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4 text-xs font-black uppercase tracking-widest text-outline">
+                            <span class="w-2 h-2 bg-primary rounded-full"></span> Respuesta garantizada < 12h
+                        </div>
+                        <div class="flex items-center gap-4 text-xs font-black uppercase tracking-widest text-outline">
+                            <span class="w-2 h-2 bg-primary rounded-full"></span> Asignación de técnico especializado
+                        </div>
+                    </div>
+                </div>
+                <form class="space-y-4" onsubmit="event.preventDefault(); alert('Ticket enviado al nexo logístico.')">
+                    <div class="grid grid-cols-2 gap-4">
+                        <input type="text" placeholder="ID OPERADOR" class="bg-surface-container-highest border-0 focus:ring-1 focus:ring-primary text-xs uppercase tracking-widest p-4">
+                        <input type="email" placeholder="EMAIL DE ENLACE" class="bg-surface-container-highest border-0 focus:ring-1 focus:ring-primary text-xs uppercase tracking-widest p-4">
+                    </div>
+                    <select class="w-full bg-surface-container-highest border-0 focus:ring-1 focus:ring-primary text-xs uppercase tracking-widest p-4">
+                        <option>INCIDENCIA TÉCNICA</option>
+                        <option>LOGÍSTICA DE ENVÍO</option>
+                        <option>CONSULTA DE RECARGA</option>
+                        <option>OTRAS OPERACIONES</option>
+                    </select>
+                    <textarea placeholder="INFORME DE SITUACIÓN..." class="w-full bg-surface-container-highest border-0 focus:ring-1 focus:ring-primary text-xs uppercase tracking-widest p-4 h-32"></textarea>
+                    <button type="submit" class="w-full bg-primary text-on-primary py-4 font-headline font-black uppercase tracking-widest hover:bg-secondary hover:text-on-secondary transition-all">Desplegar Ticket</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="mb-24">
+            <h2 class="font-headline font-black text-3xl text-on-surface uppercase mb-12 border-b border-outline-variant/20 pb-4">INFORMES FRECUENTES (FAQ)</h2>
+            <div class="space-y-6">
+                <details class="group bg-surface-container-low p-6 border border-outline-variant/10 cursor-pointer">
+                    <summary class="font-black text-xs uppercase tracking-widest text-on-surface list-none flex justify-between items-center">
+                        ¿Requerís licencia para el envío de réplicas?
+                        <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+                    </summary>
+                    <p class="mt-4 text-sm text-on-surface-variant leading-relaxed">Operamos bajo el Real Decreto de Armas vigente. Todas las réplicas se envían con tarjetas de armas de 4ª categoría y número de serie único listos para registro.</p>
+                </details>
+                <details class="group bg-surface-container-low p-6 border border-outline-variant/10 cursor-pointer">
+                    <summary class="font-black text-xs uppercase tracking-widest text-on-surface list-none flex justify-between items-center">
+                        ¿Realizáis envíos a zonas en conflicto?
+                        <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+                    </summary>
+                    <p class="mt-4 text-sm text-on-surface-variant leading-relaxed">Enviamos suministros a toda la Unión Europea y América. Para otras coordenadas, debe consultarse la viabilidad logística con nuestro oficial de despacho.</p>
+                </details>
+                <details class="group bg-surface-container-low p-6 border border-outline-variant/10 cursor-pointer">
+                    <summary class="font-black text-xs uppercase tracking-widest text-on-surface list-none flex justify-between items-center">
+                        ¿Qué garantía tienen las réplicas de gas?
+                        <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+                    </summary>
+                    <p class="mt-4 text-sm text-on-surface-variant leading-relaxed">Nuestras réplicas cuentan con 3 años de garantía limitada contra defectos de fábrica. No cubre desgaste por uso intensivo en campo o modificaciones no autorizadas.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- Social & Hours -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <h3 class="font-headline font-black text-xl text-primary uppercase">HORARIO DE OPERACIONES</h3>
+                <div class="space-y-2">
+                    <div class="flex justify-between border-b border-outline-variant/10 pb-2">
+                        <span class="text-[10px] font-black uppercase text-outline">Lunes - Viernes</span>
+                        <span class="text-xs font-mono text-on-surface">09:00 - 20:00 (CET)</span>
+                    </div>
+                    <div class="flex justify-between border-b border-outline-variant/10 pb-2">
+                        <span class="text-[10px] font-black uppercase text-outline">Sábados</span>
+                        <span class="text-xs font-mono text-on-surface">10:00 - 14:00 (CET)</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span class="text-[10px] font-black uppercase text-outline">Domingos</span>
+                        <span class="text-xs font-mono text-error">STANDBY / MANTENIMIENTO</span>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-primary/5 p-8 border border-primary/20">
+                <h3 class="font-headline font-black text-xl text-on-surface uppercase mb-6">NEXO SOCIAL</h3>
+                <p class="text-xs text-on-surface-variant mb-8">Síguenos para filtraciones de nuevos suministros y actualizaciones del armero.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-12 h-12 border border-primary flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" class="w-12 h-12 border border-primary flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="main-footer"></div>
+</body>
+</html>

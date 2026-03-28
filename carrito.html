@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Arsenal | NEXUS AIRSOFT</title>
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/cart.js" defer></script>
+</head>
+
+<body
+    class="bg-background text-on-background font-body selection:bg-tertiary selection:text-on-tertiary overflow-x-hidden">
+    <div class="noise-overlay fixed inset-0 pointer-events-none z-[100]"></div>
+
+    <div id="main-header"></div>
+
+    <!-- Contenedor principal con Flexbox para empujar el footer -->
+    <div class="flex flex-col min-h-screen">
+        <main class="flex-grow pt-32 pb-20 px-8 max-w-7xl mx-auto w-full">
+            <header class="mb-12 border-l-4 border-tertiary pl-6">
+                <h1 class="font-headline text-5xl md:text-7xl font-black text-on-surface uppercase tracking-tighter">TU
+                    ARSENAL</h1>
+                <p class="text-outline uppercase tracking-[0.2em] text-[10px] font-black mt-2">Revisión de equipamiento
+                    previo al despliegue</p>
+            </header>
+
+            <div class="grid grid-cols-1 lg:grid-cols-10 gap-16">
+                <!-- Lista de productos -->
+                <div class="lg:col-span-6 space-y-6" id="cart-items">
+                    <!-- Inyectado por cart.js -->
+                    <div class="h-64 bg-surface-container-low animate-pulse"></div>
+                </div>
+
+                <!-- Resumen Táctico -->
+                <div class="lg:col-span-4 h-fit sticky top-32">
+                    <div class="bg-surface-container p-10 border border-outline-variant/10 relative overflow-hidden">
+                        <div
+                            class="absolute top-0 right-0 w-32 h-32 bg-primary/5 -rotate-45 translate-x-12 -translate-y-12">
+                        </div>
+
+                        <h2
+                            class="font-headline font-black text-2xl uppercase mb-10 tracking-tight flex items-center justify-between">
+                            Resumen de Carga
+                            <span class="material-symbols-outlined text-outline/30">analytics</span>
+                        </h2>
+
+                        <div class="space-y-6 mb-12">
+                            <div
+                                class="flex justify-between items-center text-on-surface-variant font-headline text-xs font-bold uppercase tracking-widest">
+                                <span class="text-outline">Subtotal de Arsenal</span>
+                                <span id="cart-subtotal" class="text-on-surface">0.00€</span>
+                            </div>
+                            <div
+                                class="flex justify-between items-center text-on-surface-variant font-headline text-xs font-bold uppercase tracking-widest">
+                                <span class="text-outline">Logística (Envío)</span>
+                                <span class="text-primary">GRATIS</span>
+                            </div>
+                            <div class="h-px bg-outline-variant/20"></div>
+                            <div class="flex justify-between items-end">
+                                <span
+                                    class="font-headline font-black text-[10px] text-outline uppercase tracking-[0.3em]">Total
+                                    de Operación</span>
+                                <span id="cart-total"
+                                    class="font-headline font-black text-4xl text-on-surface tracking-tighter">0.00€</span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <button onclick="confirmarPedido()"
+                                class="w-full bg-tertiary text-on-tertiary py-6 font-headline font-black uppercase tracking-widest text-sm hover:brightness-110 active:scale-95 transition-all shadow-xl shadow-tertiary/10">
+                                CONFIRMAR DESPLIEGUE
+                            </button>
+                            <a href="catalogo.html"
+                                class="block text-center py-4 text-[10px] font-black text-outline hover:text-on-surface transition-all uppercase tracking-[0.2em] border border-outline-variant/20 hover:border-outline-variant">
+                                CONTINUAR SUMINISTRO
+                            </a>
+                        </div>
+
+                        <div class="mt-8 flex items-center gap-4 text-outline/40 justify-center">
+                            <span class="material-symbols-outlined text-sm">shield</span>
+                            <span class="text-[9px] font-bold uppercase tracking-widest">Pago Encriptado AES-256</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <div id="main-footer"></div>
+    </div>
+
+    <script>
+        // Disparar renderizado inicial
+        document.addEventListener("DOMContentLoaded", () => {
+            if (typeof renderCart === 'function') renderCart();
+        });
+
+        // Escuchar cambios globales (por si acaso)
+        window.addEventListener('cartUpdated', renderCart);
+    </script>
+</body>
+
+</html>

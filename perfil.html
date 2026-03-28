@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Perfil | NEXUS AIRSOFT</title>
+    
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/cart.js" defer></script>
+</head>
+
+<body class="bg-background text-on-background font-body selection:bg-tertiary selection:text-on-tertiary overflow-x-hidden">
+    <div class="noise-overlay fixed inset-0 pointer-events-none z-[100]"></div>
+    
+    <div id="main-header"></div>
+
+    <main class="pt-32 pb-20 min-h-screen px-6 md:px-12 max-w-7xl mx-auto">
+        <!-- Dashboard Header -->
+        <header class="mb-12 border-l-4 border-secondary pl-6">
+            <h1 class="text-4xl md:text-6xl font-black font-headline tracking-tighter uppercase mb-2">PANEL DE OPERADOR</h1>
+            <div class="flex items-center gap-4 text-primary text-xs font-label tracking-widest uppercase">
+                <span>ESTADO: AUTENTICADO</span>
+                <span class="w-2 h-2 bg-primary rounded-full animate-pulse"></span>
+                <span class="text-outline">ID: NX-USER-PENDING</span>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- Sidebar Navigation -->
+            <aside class="lg:col-span-3 space-y-6">
+                <nav class="flex flex-col gap-1">
+                    <a href="#personal-data" class="bg-surface-container-high text-on-surface p-4 flex items-center gap-3 border-r-4 border-primary transition-all">
+                        <span class="material-symbols-outlined text-sm">settings</span>
+                        <span class="font-headline text-xs font-bold tracking-widest uppercase">Datos Personales</span>
+                    </a>
+                    <a href="#order-history" class="hover:bg-surface-container-high p-4 flex items-center gap-3 transition-all text-outline hover:text-on-surface group">
+                        <span class="material-symbols-outlined text-sm">history</span>
+                        <span class="font-headline text-xs font-bold tracking-widest uppercase">Historial de Pedidos</span>
+                    </a>
+                    <a href="#invoices" class="hover:bg-surface-container-high p-4 flex items-center gap-3 transition-all text-outline hover:text-on-surface group">
+                        <span class="material-symbols-outlined text-sm">description</span>
+                        <span class="font-headline text-xs font-bold tracking-widest uppercase">Documentación</span>
+                    </a>
+                    <a href="lista-deseos.html" class="hover:bg-surface-container-high p-4 flex items-center gap-3 transition-all text-outline hover:text-on-surface group">
+                        <span class="material-symbols-outlined text-sm">favorite</span>
+                        <span class="font-headline text-xs font-bold tracking-widest uppercase">Lista de Deseos</span>
+                    </a>
+                </nav>
+                
+                <div class="p-6 bg-surface-container-low border border-outline-variant/10 relative overflow-hidden group">
+                    <div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    <p class="text-[10px] text-primary uppercase tracking-[0.2em] mb-4 font-black">Soporte Táctico</p>
+                    <p class="text-xs text-on-surface-variant leading-relaxed mb-6">¿Necesitas modificar datos críticos o solicitar baja de servicio?</p>
+                    <a href="contacto.html" class="text-secondary text-[10px] font-black uppercase tracking-widest flex items-center gap-2 hover:gap-4 transition-all">
+                        ABRIR COMUNICACIÓN
+                        <span class="material-symbols-outlined text-xs">arrow_forward</span>
+                    </a>
+                </div>
+            </aside>
+
+            <!-- Main Content Area -->
+            <div class="lg:col-span-9 space-y-16 scroll-smooth">
+                <!-- Section: Personal Data -->
+                <section id="personal-data" class="bg-surface-container p-8 border border-outline-variant/10">
+                    <h2 class="font-headline text-xl font-black uppercase tracking-widest mb-10 flex items-center gap-4">
+                        <span class="w-12 h-1 bg-primary"></span>
+                        Información de Registro
+                    </h2>
+                    <form class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="flex flex-col gap-2">
+                            <label class="text-[10px] font-black text-outline uppercase tracking-widest">Nombre Completo</label>
+                            <input type="text" placeholder="INTRODUZCA NOMBRE..." class="bg-surface-container-high border-none text-on-surface font-headline p-4 focus:ring-2 focus:ring-primary/20">
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-[10px] font-black text-outline uppercase tracking-widest">Indicativo (Callsign)</label>
+                            <input type="text" placeholder="EJ: FANTASMA_01" class="bg-surface-container-high border-none text-secondary font-headline p-4 focus:ring-2 focus:ring-secondary/20">
+                        </div>
+                        <div class="flex flex-col gap-2 md:col-span-2">
+                            <label class="text-[10px] font-black text-outline uppercase tracking-widest">Enlace de Comunicación (Email)</label>
+                            <input type="email" placeholder="operador@nexus-ops.com" class="bg-surface-container-high border-none text-on-surface font-headline p-4 focus:ring-2 focus:ring-primary/20">
+                        </div>
+                        <div class="flex flex-col gap-2 md:col-span-2">
+                            <label class="text-[10px] font-black text-outline uppercase tracking-widest">Zona de Despliegue (Dirección)</label>
+                            <textarea rows="3" placeholder="DIRECCIÓN COMPLETA DE ENVÍO..." class="bg-surface-container-high border-none text-on-surface font-headline p-4 focus:ring-2 focus:ring-primary/20"></textarea>
+                        </div>
+                        <div class="md:col-span-2 flex justify-end">
+                            <button class="bg-on-surface text-surface px-12 py-4 font-headline font-black uppercase tracking-widest text-xs hover:bg-primary hover:text-on-primary transition-all">
+                                GUARDAR CAMBIOS
+                            </button>
+                        </div>
+                    </form>
+                </section>
+
+                <!-- Section: Order History -->
+                <section id="order-history" class="pt-8">
+                    <h2 class="font-headline text-xl font-black uppercase tracking-widest mb-8 flex items-center gap-4">
+                        <span class="w-12 h-1 bg-primary"></span>
+                        Historial de Misiones
+                    </h2>
+                    <div class="bg-surface-container-low border border-dashed border-outline-variant/30 p-12 text-center">
+                        <span class="material-symbols-outlined text-outline/20 text-6xl mb-4">inventory_2</span>
+                        <p class="text-outline uppercase tracking-widest text-xs font-bold">Sin despliegues registrados. Tu historial de pedidos aparecerá aquí.</p>
+                        <a href="catalogo.html" class="inline-block mt-6 text-primary text-[10px] font-black uppercase tracking-widest border-b border-primary pb-1 hover:text-tertiary hover:border-tertiary transition-colors">Iniciar Primera Misión</a>
+                    </div>
+                </section>
+
+                <!-- Section: Invoices -->
+                <section id="invoices" class="pt-8">
+                    <h2 class="font-headline text-xl font-black uppercase tracking-widest mb-8 flex items-center gap-4">
+                        <span class="w-12 h-1 bg-primary"></span>
+                        Registros de Carga (Facturas)
+                    </h2>
+                    <div class="bg-surface-container-low border border-dashed border-outline-variant/30 p-12 text-center">
+                        <span class="material-symbols-outlined text-outline/20 text-6xl mb-4">description</span>
+                        <p class="text-outline uppercase tracking-widest text-xs font-bold">No se han emitido documentos de cargo todavía.</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <div id="main-footer"></div>
+
+    <style>
+        html { scroll-behavior: smooth; }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: var(--surface-container-lowest); }
+        ::-webkit-scrollbar-thumb { background: var(--outline-variant); }
+        ::-webkit-scrollbar-thumb:hover { background: var(--primary); }
+    </style>
+</body>
+</html>

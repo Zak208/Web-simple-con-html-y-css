@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>NEXUS AIRSOFT | Precisión Táctica Garantizada</title>
+
+    <!-- Tailwind CDN (Opcional: puedes descargarlo luego para mayor velocidad) -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Estilos Globales -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Configuración Global y Lógica -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/cart.js" defer></script>
+    <script src="assets/js/products.js" defer></script>
+</head>
+
+<body
+    class="bg-background text-on-background font-body selection:bg-tertiary selection:text-on-tertiary overflow-x-hidden">
+    <div class="noise-overlay fixed inset-0 pointer-events-none z-[100]"></div>
+    <!-- TopNavBar -->
+    <div id="main-header"></div>
+    <main class="pt-20">
+        <!-- Hero Section -->
+        <section class="relative h-[921px] flex items-center overflow-hidden bg-surface-container-lowest">
+            <div class="absolute inset-0 z-0">
+                <img alt="Jugador profesional de airsoft con equipo táctico completo apuntando rifle"
+                    class="w-full h-full object-cover opacity-60 grayscale-[0.4]"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0rpmes2lxRuWtGaa_aJr8fVX42Yj8hu8qYt_goitmwxJbfxu7BYH-tFpyty6nt4BNYiRHWvlATL1M-F8gg6ngq8i85bjt7TuVh9zHDd-ylK6huFPGTtGHlzBPbJ5aVvgoeok74MGYpLbYT1esUdPKK2D9pSf0Z0_z8EC_wR8gGBEeh0S0jQcssAXfktLTdG3NdOd03fpIlarirUnKEIgQLzIlnEMSMbGzfQB7tJjtjvNmqx3LiyeD-XKLBxj8FdQLbL04Y2S6oCc" />
+                <div class="absolute inset-0 bg-gradient-to-r from-background via-transparent to-transparent"></div>
+            </div>
+            <div class="relative z-10 px-8 md:px-20 w-full max-w-7xl">
+                <div class="flex flex-col gap-6">
+                    <div class="flex items-center gap-4">
+                        <span class="h-[2px] w-12 bg-secondary"></span>
+                        <span class="font-label text-secondary tracking-[0.3em] text-xs font-bold uppercase">Operaciones
+                            Listas para el Campo</span>
+                    </div>
+                    <h1
+                        class="font-headline text-6xl md:text-8xl font-black text-on-surface leading-[0.9] tracking-tighter max-w-4xl">
+                        EQUIPAMIENTO <span class="text-primary">TÁCTICO</span><br />DE PRECISIÓN ÉLITE.
+                    </h1>
+                    <p class="max-w-xl text-on-surface-variant text-lg leading-relaxed font-body">
+                        Diseñado para el operador moderno. Proporcionamos réplicas de airsoft de alto rendimiento y
+                        equipo de grado militar que nunca comprometen la fiabilidad.
+                    </p>
+                    <div class="flex flex-wrap gap-4 mt-4">
+                        <button
+                            class="bg-tertiary text-on-tertiary px-10 py-5 font-headline font-bold uppercase tracking-widest hover:brightness-110 transition-all active:scale-95">
+                            Equípate Ahora
+                        </button>
+                        <button
+                            class="border border-outline-variant text-on-surface px-10 py-5 font-headline font-bold uppercase tracking-widest hover:bg-surface-container-high transition-all active:scale-95">
+                            Ver Armería
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Side HUD Element -->
+            <div
+                class="absolute bottom-10 right-10 hidden lg:flex flex-col gap-4 p-6 bg-surface-variant/60 backdrop-blur-md border-l-4 border-secondary">
+                <div class="flex justify-between items-center gap-12">
+                    <span class="font-label text-[10px] uppercase tracking-widest opacity-60">Estado</span>
+                    <span class="font-label text-[10px] uppercase text-secondary font-bold">En Stock</span>
+                </div>
+                <div class="flex justify-between items-center gap-12">
+                    <span class="font-label text-[10px] uppercase tracking-widest opacity-60">Ubicación</span>
+                    <span class="font-label text-[10px] uppercase text-on-surface">Sitio Alpha</span>
+                </div>
+                <div class="flex justify-between items-center gap-12">
+                    <span class="font-label text-[10px] uppercase tracking-widest opacity-60">Ref No.</span>
+                    <span class="font-label text-[10px] uppercase text-on-surface">NX-2024-TR</span>
+                </div>
+            </div>
+        </section>
+        <!-- Tactical Deals Section (Epic Games Style Slider) -->
+        <section class="py-24 px-8 bg-surface">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex items-center gap-4 mb-10">
+                    <span class="h-8 w-1 bg-primary"></span>
+                    <h2 class="font-headline text-3xl font-black text-on-surface tracking-tighter uppercase">Ofertas de
+                        Temporada</h2>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-10 gap-6 min-h-[500px]">
+                    <!-- Panel Izquierdo: Imagen Dinámica -->
+                    <div id="season-offers-container"
+                        class="lg:col-span-6 bg-surface-container-low overflow-hidden relative border border-outline-variant/10">
+                        <!-- Inyectado por JS -->
+                    </div>
+
+                    <!-- Panel Derecho: Detalles Dinámicos -->
+                    <div id="offer-details-panel"
+                        class="lg:col-span-4 flex flex-col justify-center p-8 md:p-12 bg-surface-container border border-outline-variant/10">
+                        <!-- Inyectado por JS -->
+                    </div>
+                </div>
+
+                <!-- Indicadores (Puntos) -->
+                <div id="offer-dots" class="flex justify-center gap-3 mt-8">
+                    <!-- Inyectado por JS -->
+                </div>
+            </div>
+            </div>
+        </section>
+        <!-- New Arrivals Section -->
+        <section class="py-24 px-8 bg-surface-container-low">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex justify-between items-end mb-16 border-l-4 border-tertiary pl-6">
+                    <div>
+                        <span class="text-tertiary font-bold tracking-widest text-xs uppercase block mb-2">Envío
+                            Directo</span>
+                        <h2 class="font-headline text-5xl font-black text-on-surface">NOVEDADES</h2>
+                    </div>
+                    <div class="flex gap-4">
+                        <button
+                            class="w-12 h-12 flex items-center justify-center border border-outline-variant hover:bg-surface-container-highest transition-colors">
+                            <span class="material-symbols-outlined">chevron_left</span>
+                        </button>
+                        <button
+                            class="w-12 h-12 flex items-center justify-center border border-outline-variant hover:bg-surface-container-highest transition-colors">
+                            <span class="material-symbols-outlined">chevron_right</span>
+                        </button>
+                    </div>
+                </div>
+                <!-- Contenedor dinámico de novedades -->
+                <div id="arrivals-container"
+                    class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-outline-variant">
+                    <!-- Se inyectará por JS -->
+                </div>
+            </div>
+        </section>
+        <!-- Technical Specs / Highlight Banner -->
+        <section class="py-20 bg-background overflow-hidden">
+            <div class="relative px-8">
+                <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-16">
+                    <div class="relative order-2 md:order-1">
+                        <div class="absolute -top-10 -left-10 w-40 h-40 border-t-2 border-l-2 border-primary/30"></div>
+                        <div class="relative bg-surface-container-high p-8">
+                            <h3 class="font-headline text-2xl font-black text-secondary mb-6 tracking-tight">LA GARANTÍA
+                                NEXUS</h3>
+                            <div class="space-y-6">
+                                <div class="flex gap-4">
+                                    <span class="material-symbols-outlined text-primary">verified</span>
+                                    <div>
+                                        <p class="font-headline font-bold text-on-surface text-sm uppercase mb-1">
+                                            Fiabilidad Probada en Campo</p>
+                                        <p class="text-xs text-on-surface-variant font-body leading-relaxed">Cada
+                                            réplica se somete a un control de precisión de 50 puntos antes de salir de
+                                            nuestro almacén.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4">
+                                    <span class="material-symbols-outlined text-primary">build_circle</span>
+                                    <div>
+                                        <p class="font-headline font-bold text-on-surface text-sm uppercase mb-1">
+                                            Soporte Técnico de por Vida</p>
+                                        <p class="text-xs text-on-surface-variant font-body leading-relaxed">Acceda a
+                                            nuestros técnicos veteranos para puestas a punto, mantenimiento y
+                                            construcciones personalizadas.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4">
+                                    <span class="material-symbols-outlined text-primary">local_shipping</span>
+                                    <div>
+                                        <p class="font-headline font-bold text-on-surface text-sm uppercase mb-1">
+                                            Logística Táctica Global</p>
+                                        <p class="text-xs text-on-surface-variant font-body leading-relaxed">Envío
+                                            seguro y urgente a todas las principales operaciones de campo del mundo.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2">
+                        <h2
+                            class="font-headline text-5xl font-black text-on-surface mb-6 leading-none tracking-tighter">
+                            RENDIMIENTO <br /><span class="text-secondary">SIN COMPROMISO.</span>
+                        </h2>
+                        <p class="text-on-surface-variant mb-8 text-lg font-body max-w-lg leading-relaxed">
+                            No solo vendemos equipo de airsoft. Suministramos herramientas para la excelencia táctica.
+                            Desde el ajuste interno hasta la ergonomía externa, Nexus Airsoft garantiza que su
+                            equipamiento esté listo para la misión.
+                        </p>
+                        <div class="grid grid-cols-3 gap-8 border-t border-outline-variant pt-8">
+                            <div>
+                                <p class="font-headline text-3xl font-black text-on-surface">15k+</p>
+                                <p class="font-label text-[10px] uppercase text-secondary font-bold tracking-widest">
+                                    Operadores</p>
+                            </div>
+                            <div>
+                                <p class="font-headline text-3xl font-black text-on-surface">500+</p>
+                                <p class="font-label text-[10px] uppercase text-secondary font-bold tracking-widest">
+                                    Réplicas</p>
+                            </div>
+                            <div>
+                                <p class="font-headline text-3xl font-black text-on-surface">24/7</p>
+                                <p class="font-label text-[10px] uppercase text-secondary font-bold tracking-widest">
+                                    Listos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Newsletter / Mission Update -->
+        <section class="py-24 px-8 border-t border-outline-variant bg-surface-container-lowest">
+            <div class="max-w-4xl mx-auto text-center">
+                <span class="material-symbols-outlined text-primary text-5xl mb-6">rss_feed</span>
+                <h2 class="font-headline text-4xl font-black text-on-surface mb-4">NEXUS Airsoft. Tu punto de mira, tu
+                    punto de encuentro</h2>
+                <p class="text-on-surface-variant mb-10 font-body">Reciba informes de misión sobre la llegada de nuevas
+                    existencias, eventos tácticos y descuentos exclusivos en la armería.</p>
+                <form class="flex flex-col md:flex-row gap-0 group">
+                    <input
+                        class="flex-grow bg-surface-container-high border-none text-on-surface font-headline font-bold uppercase text-sm tracking-widest px-8 py-5 focus:ring-0 focus:outline-none placeholder:text-outline"
+                        placeholder="INTRODUZCA EMAIL DE OPERADOR" type="email" />
+                    <button
+                        class="bg-tertiary text-on-tertiary px-12 py-5 font-headline font-black uppercase tracking-widest hover:bg-secondary-fixed transition-colors">
+                        ALISTARSE
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <div id="main-footer"></div>
+</body>
+
+</html>
