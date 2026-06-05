@@ -1,27 +1,50 @@
-document.addEventListener('DOMContentLoaded', () => {
-    // Aplicar animación de entrada a la página
-    document.body.classList.add('page-enter');
 
-    // Interceptar clics en enlaces internos para animación de salida
-    const links = document.querySelectorAll('a');
-    
-    links.forEach(link => {
-        link.addEventListener('click', function(e) {
-            const target = this.getAttribute('href');
+
+/**
+ * MOTOR DE TRANSICIONES ENTRE PÁGINAS DE NEXUS
+ * Este módulo se ejecuta de forma autónoma (IIFE) para controlar las transiciones fluidas de entrada
+ * y salida entre las distintas páginas del sitio web, evitando cortes visuales bruscos.
+ */
+(function() {
+    /**
+     * Inicializa las animaciones de transición interceptando la navegación estándar.
+     */
+    function initTransitions() {
+
+        document.body.classList.add('page-enter');
+
+        document.addEventListener('click', function(e) {
             
-            // Si es un enlace interno y no es un ancla (#)
-            if (target && target.indexOf('#') !== 0 && target.indexOf('http') !== 0 && target.indexOf('mailto') !== 0 && target.indexOf('tel') !== 0) {
-                e.preventDefault(); // Detener la navegación instantánea
-                
-                // Aplicar clase de salida
+            const link = e.target.closest('a');
+            if (!link) return;
+            
+            const target = link.getAttribute('href');
+
+            if (target && 
+                target.indexOf('#') !== 0 && 
+                target.indexOf('http') !== 0 && 
+                target.indexOf('javascript:') !== 0 &&
+                target.indexOf('mailto:') !== 0 && 
+                target.indexOf('tel:') !== 0 && 
+                !link.hasAttribute('download') && 
+                link.getAttribute('target') !== '_blank') {
+
+                e.preventDefault();
+
                 document.body.classList.remove('page-enter');
                 document.body.classList.add('page-exit');
-                
-                // Esperar a que termine la animación antes de navegar (400ms = coincide con la duración en CSS)
+
                 setTimeout(() => {
                     window.location.href = target;
                 }, 400); 
             }
         });
-    });
-});
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initTransitions);
+    } else {
+        initTransitions();
+    }
+})();
+

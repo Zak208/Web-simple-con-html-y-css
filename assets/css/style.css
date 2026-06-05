@@ -1,169 +1,913 @@
 /* assets/css/style.css */
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700;900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+:root {
+    --primary-glow: rgba(194, 202, 175, 0.3);
+    --accent-glow: rgba(255, 182, 147, 0.3);
+    --hud-border: rgba(144, 145, 136, 0.2);
+}
 
 .material-symbols-outlined {
     font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
 }
 
-.noise-overlay {
-    position: relative;
+/* Custom Scrollbar Tactical */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #0c0e10;
+}
+::-webkit-scrollbar-thumb {
+    background: #333537;
+    border-radius: 0px;
+}
+body {
+    /* cursor style handled by scroll-animations.js */
 }
 
-.noise-overlay::before {
-    content: "";
+/* Re-show cursor on interactive elements if needed, or keep it hidden for full immersion */
+a, button, select, input, textarea, .cursor-pointer {
+    /* cursor style handled by JS/default */
+}
+
+@media (max-width: 1024px) {
+    body, a, button, select, input, textarea, .cursor-pointer {
+        cursor: auto;
+    }
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #c2caaf;
+}
+
+.noise-overlay {
     position: fixed;
     inset: 0;
     background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-    opacity: 0.03;
+    opacity: 0.05;
     pointer-events: none;
     z-index: 100;
 }
 
-.blueprint-pattern {
-    background-image: radial-gradient(rgba(194, 202, 175, 0.05) 1px, transparent 0);
-    background-size: 24px 24px;
+/* Scanline Effect */
+.scanline-effect {
+    position: relative;
+    overflow: hidden;
+}
+.scanline-effect::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        transparent 50%,
+        rgba(194, 202, 175, 0.02) 50%
+    );
+    background-size: 100% 4px;
+    pointer-events: none;
+    z-index: 10;
 }
 
-.ghost-border {
-    border: 1px solid rgba(144, 145, 136, 0.15);
+.scanline-moving::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100px;
+    background: linear-gradient(0deg, rgba(194, 202, 175, 0) 0%, rgba(194, 202, 175, 0.05) 50%, rgba(194, 202, 175, 0) 100%);
+    top: -100px;
+    left: 0;
+    z-index: 11;
+    animation: scanlineMove 4s linear infinite;
 }
 
-.camo-gradient {
-    background: linear-gradient(135deg, #1a1c1e 25%, #3d4430 25%, #3d4430 50%, #1a1c1e 50%, #1a1c1e 75%, #3d4430 75%, #3d4430 100%);
-    background-size: 40px 40px;
-    opacity: 0.1;
+@keyframes scanlineMove {
+    0% { top: -100px; }
+    100% { top: 100%; }
 }
 
-.active-deal-glow {
-    box-shadow: inset 4px 0 0 0 #c2caaf;
+/* Tactical Corner Brackets */
+.tactical-bracket {
+    position: relative;
+}
+.tactical-bracket::before,
+.tactical-bracket::after {
+    content: "";
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border-color: var(--primary-glow);
+    border-style: solid;
+    transition: all 0.3s ease;
+}
+.tactical-bracket::before {
+    top: -5px;
+    left: -5px;
+    border-width: 2px 0 0 2px;
+}
+.tactical-bracket::after {
+    bottom: -5px;
+    right: -5px;
+    border-width: 0 2px 2px 0;
+}
+.tactical-bracket:hover::before,
+.tactical-bracket:hover::after {
+    width: 25px;
+    height: 25px;
+    border-color: #c2caaf;
 }
 
-/* Transiciones suaves para la interactividad */
+/* Custom Cursor Hiding Disabled - Default cursor restored */
+
+/* Glitch Effect */
+.glitch-hover:hover {
+    animation: glitch 0.3s cubic-bezier(.25,.46,.45,.94) both infinite;
+}
+
+@keyframes glitch {
+    0% { transform: translate(0); }
+    20% { transform: translate(-2px, 2px); }
+    40% { transform: translate(-2px, -2px); }
+    60% { transform: translate(2px, 2px); }
+    80% { transform: translate(2px, -2px); }
+    100% { transform: translate(0); }
+}
+
+/* Advanced Transitions */
 .product-card {
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    background: rgba(26, 28, 30, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(144, 145, 136, 0.1);
+}
+
+.product-card {
+    background: #1a1c1e; /* Fondo sólido para mejorar contraste */
+    border: 1px solid rgba(194, 202, 175, 0.05);
 }
 
 .product-card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-8px) scale(1.02);
+    border-color: rgba(194, 202, 175, 0.5);
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5), 0 0 15px rgba(194, 202, 175, 0.1);
 }
 
-.btn-tactical {
-    @apply uppercase tracking-widest font-headline font-bold transition-all active:scale-95;
+/* Parallax Container */
+.parallax-bg {
+    transform: translateZ(0);
+    will-change: transform;
 }
 
-/* Animaciones */
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-    }
-
-    to {
-        opacity: 1;
-    }
+/* 3D and Advanced UI/UX Pro Max Animations */
+.perspective-container {
+    perspective: 2000px;
+    transform-style: preserve-3d;
 }
 
-@keyframes slideUp {
-    from {
-        transform: translateY(20px);
-        opacity: 0;
-    }
-
-    to {
-        transform: translateY(0);
-        opacity: 1;
-    }
+.tilt-3d {
+    transition: transform 0.3s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.3s ease;
+    transform-style: preserve-3d;
+    will-change: transform;
 }
 
-.animate-fade-in {
-    animation: fadeIn 0.6s ease-out forwards;
+.tilt-3d:hover {
+    transform: rotateX(var(--rotate-x, 0deg)) rotateY(var(--rotate-y, 0deg)) translateZ(30px);
+    box-shadow: 
+        0 20px 40px rgba(0, 0, 0, 0.4),
+        0 0 20px var(--primary-glow);
 }
 
-.animate-slide-up {
-    animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-}
+.z-depth-1 { transform: translateZ(15px); }
+.z-depth-2 { transform: translateZ(35px); }
+.z-depth-3 { transform: translateZ(60px); }
 
-.hover-glow:hover {
-    box-shadow: 0 0 15px rgba(194, 202, 175, 0.2);
-    border-color: #ffb693;
-}
-
-/* Estilos de Rebajas */
-.badge-sale {
+.holographic-overlay {
     position: absolute;
-    top: 1rem;
-    left: 1rem;
-    background: #ffb693;
-    color: #561f00;
-    font-size: 10px;
-    font-weight: 800;
-    padding: 2px 8px;
-    letter-spacing: 0.05em;
-    z-index: 20;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.05) 50%, rgba(255,255,255,0) 100%);
+    pointer-events: none;
+    z-index: 5;
+    mix-blend-mode: overlay;
+    opacity: 0;
+    transition: opacity 0.3s;
 }
 
-.price-original {
-    text-decoration: line-through;
-    color: #909188;
-    font-size: 0.85em;
-    margin-right: 8px;
+.product-card:hover .holographic-overlay {
+    opacity: 1;
+    animation: holo-sweep 2s infinite linear;
 }
 
-/* Transiciones de Slider */
-.slider-transition {
-    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+@keyframes holo-sweep {
+    0% { transform: translateX(-100%) rotate(25deg); }
+    100% { transform: translateX(100%) rotate(25deg); }
 }
 
-.offer-fade {
-    animation: fadeIn 0.4s ease-in;
+.float-3d {
+    animation: float-3d 6s ease-in-out infinite;
 }
 
-/* Page Transitions */
-body.page-enter {
-    animation: pageFadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+@keyframes float-3d {
+    0%, 100% { transform: translateY(0) rotateX(0) rotateY(0); }
+    25% { transform: translateY(-10px) rotateX(5deg) rotateY(2deg); }
+    50% { transform: translateY(0) rotateX(0) rotateY(5deg); }
+    75% { transform: translateY(5px) rotateX(-2deg) rotateY(-2deg); }
 }
 
-body.page-exit {
-    animation: pageFadeOut 0.4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+.reveal-3d {
+    opacity: 0;
+    transform: perspective(2000px) rotateX(-15deg) translateZ(-100px) translateY(50px);
+    transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+    backface-visibility: hidden;
 }
 
-@keyframes pageFadeIn {
-    from {
+.reveal-3d.is-visible {
+    opacity: 1;
+    transform: perspective(2000px) rotateX(0) translateZ(0) translateY(0);
+}
+
+.reveal-3d-left {
+    opacity: 0;
+    transform: perspective(2000px) rotateY(-20deg) translateZ(-50px) translateX(-50px);
+    transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+    backface-visibility: hidden;
+}
+
+.reveal-3d-left.is-visible {
+    opacity: 1;
+    transform: perspective(2000px) rotateY(0) translateZ(0) translateX(0);
+}
+
+.reveal-3d-right {
+    opacity: 0;
+    transform: perspective(2000px) rotateY(20deg) translateZ(-50px) translateX(50px);
+    transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+    backface-visibility: hidden;
+}
+
+.reveal-3d-right.is-visible {
+    opacity: 1;
+    transform: perspective(2000px) rotateY(0) translateZ(0) translateX(0);
+}
+
+/* Scroll Progress Line Upgrade */
+#scroll-progress-hud {
+    background: linear-gradient(to bottom, var(--primary), var(--secondary));
+    box-shadow: 0 0 15px var(--primary);
+    position: relative;
+}
+
+#scroll-progress-hud::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 8px;
+    height: 8px;
+    background: var(--primary);
+    border-radius: 50%;
+    box-shadow: 0 0 20px var(--primary);
+}
+
+/* Scroll Animations Enhanced */
+.reveal-tactical {
+    animation: reveal-tactical 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes reveal-tactical {
+    0% { 
+        opacity: 0; 
+        transform: scale(1.05) translateX(30px); 
+        filter: brightness(2) blur(15px);
+        clip-path: inset(0 100% 0 0);
+    }
+    100% { 
+        opacity: 1; 
+        transform: scale(1) translateX(0); 
+        filter: brightness(1) blur(0);
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+.scanline-reveal {
+    animation: scanline-reveal 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes scanline-reveal {
+    0% { 
+        clip-path: inset(0 0 100% 0); 
+        filter: brightness(3) contrast(1.5);
         opacity: 0;
-        transform: translateY(15px);
     }
-    to {
+    30% {
         opacity: 1;
-        transform: translateY(0);
+    }
+    100% { 
+        clip-path: inset(0 0 0 0); 
+        filter: brightness(1) contrast(1);
+        opacity: 1;
     }
 }
 
-@keyframes pageFadeOut {
-    from {
-        opacity: 1;
-        transform: translateY(0);
-    }
-    to {
-        opacity: 0;
-        transform: translateY(-15px);
-    }
+/* Staggered Entrance */
+.stagger-container > *:nth-child(1) { transition-delay: 100ms; }
+.stagger-container > *:nth-child(2) { transition-delay: 200ms; }
+.stagger-container > *:nth-child(3) { transition-delay: 300ms; }
+.stagger-container > *:nth-child(4) { transition-delay: 400ms; }
+.stagger-container > *:nth-child(5) { transition-delay: 500ms; }
+.stagger-container > *:nth-child(6) { transition-delay: 600ms; }
+
+/* Bento Grid System */
+.bento-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: minmax(150px, auto);
 }
 
-/* Scroll Animations */
-.animate-on-scroll {
+.bento-item-large { grid-column: span 2; grid-row: span 2; }
+.bento-item-wide { grid-column: span 2; }
+.bento-item-tall { grid-row: span 2; }
+
+@media (max-width: 768px) {
+    .bento-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .bento-item-large { grid-column: span 2; }
+}
+
+/* Typewriter animations removed for better readability and mobile wrapping */
+.hud-typing {
+    /* Displays instantly and naturally */
+}
+
+/* Clip Path Reveal */
+.reveal-clip {
+    clip-path: polygon(0 0, 0 0, 0 100%, 0% 100%);
+    transition: clip-path 1s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.reveal-clip.is-visible {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Blueprint Pattern */
+.blueprint-pattern {
+    background-color: #121416;
+    background-image: 
+        linear-gradient(rgba(194, 202, 175, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(194, 202, 175, 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+}
+
+.blueprint-pattern-fine {
+    background-image: 
+        linear-gradient(rgba(194, 202, 175, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(194, 202, 175, 0.02) 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+/* Vertical Text Utility */
+.vertical-text {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+}
+
+/* Terminal Sidebar Effect */
+.terminal-sidebar {
+    position: relative;
+    overflow: hidden;
+}
+
+.terminal-sidebar::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #c2caaf, transparent);
+    animation: terminal-scan 4s linear infinite;
+    opacity: 0.1;
+    z-index: 1;
+}
+
+@keyframes terminal-scan {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(1000%); }
+}
+
+/* Cascade Animation for Grid */
+.reveal-cascade > * {
     opacity: 0;
     transform: translateY(30px);
     transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.animate-on-scroll.is-visible {
+.reveal-cascade.is-visible > * {
     opacity: 1;
     transform: translateY(0);
 }
 
-/* Delays para escalonamiento */
-.delay-100 { transition-delay: 100ms; }
-.delay-200 { transition-delay: 200ms; }
-.delay-300 { transition-delay: 300ms; }
-.delay-400 { transition-delay: 400ms; }
-.delay-500 { transition-delay: 500ms; }
+.reveal-cascade > *:nth-child(1) { transition-delay: 0.05s; }
+.reveal-cascade > *:nth-child(2) { transition-delay: 0.15s; }
+.reveal-cascade > *:nth-child(3) { transition-delay: 0.25s; }
+.reveal-cascade > *:nth-child(4) { transition-delay: 0.35s; }
+.reveal-cascade > *:nth-child(5) { transition-delay: 0.45s; }
+.reveal-cascade > *:nth-child(6) { transition-delay: 0.55s; }
+
+/* Page Transitions (Tactical Sweep & Fade) */
+body {
+    opacity: 0;
+    filter: blur(10px) brightness(1.2);
+    transition: opacity 0.4s cubic-bezier(0.23, 1, 0.32, 1), filter 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+body.page-enter {
+    opacity: 1;
+    filter: blur(0px) brightness(1);
+}
+
+body.page-exit {
+    opacity: 0;
+    filter: blur(15px) brightness(0.5);
+    transition: opacity 0.3s cubic-bezier(0.23, 1, 0.32, 1), filter 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Advanced Chromatic Aberration Glitch */
+.glitch-hover:hover {
+    animation: glitch-rgb 0.2s cubic-bezier(.25,.46,.45,.94) both infinite;
+    text-shadow: 
+        -1.5px -1.5px 0px rgba(0, 255, 255, 0.7), 
+         1.5px  1.5px 0px rgba(255, 0, 128, 0.7);
+}
+
+@keyframes glitch-rgb {
+    0% {
+        transform: translate(0);
+        text-shadow: -1.5px -1.5px 0px rgba(0, 255, 255, 0.7), 1.5px 1.5px 0px rgba(255, 0, 128, 0.7);
+    }
+    20% {
+        transform: translate(-1px, 1px);
+        text-shadow: 1.5px -1.5px 0px rgba(0, 255, 255, 0.7), -1.5px 1.5px 0px rgba(255, 0, 128, 0.7);
+    }
+    40% {
+        transform: translate(-1px, -1px);
+        text-shadow: -1.5px 1.5px 0px rgba(0, 255, 255, 0.7), 1.5px -1.5px 0px rgba(255, 0, 128, 0.7);
+    }
+    60% {
+        transform: translate(1px, 1px);
+        text-shadow: 1.5px 1.5px 0px rgba(0, 255, 255, 0.7), -1.5px -1.5px 0px rgba(255, 0, 128, 0.7);
+    }
+    80% {
+        transform: translate(1px, -1px);
+        text-shadow: -1.5px -1.5px 0px rgba(0, 255, 255, 0.7), 1.5px 1.5px 0px rgba(255, 0, 128, 0.7);
+    }
+    100% {
+        transform: translate(0);
+        text-shadow: -1.5px -1.5px 0px rgba(0, 255, 255, 0.7), 1.5px 1.5px 0px rgba(255, 0, 128, 0.7);
+    }
+}
+
+/* Holographic Reflection Shine Effect */
+.holographic-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 5;
+    mix-blend-mode: color-dodge;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    background: radial-gradient(
+        circle at var(--mx, 50%) var(--my, 50%),
+        rgba(255, 255, 255, 0.15) 0%,
+        rgba(255, 255, 255, 0.05) 40%,
+        transparent 80%
+    );
+}
+
+.product-card:hover .holographic-overlay,
+.tilt-3d:hover .holographic-overlay {
+    opacity: 1;
+}
+
+/* Header and Navigation Bar animations */
+nav {
+    transition: height 0.4s cubic-bezier(0.16, 1, 0.3, 1), 
+                background-color 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: height, background-color, border-color;
+}
+
+nav.header-scrolled {
+    height: 60px !important;
+    background-color: rgba(18, 20, 22, 0.96) !important;
+    border-color: rgba(194, 202, 175, 0.15) !important;
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+}
+
+/* Interactive Blueprint Grid Mouse Glow */
+.blueprint-pattern, .blueprint-pattern-fine {
+    position: relative;
+}
+
+.blueprint-pattern::after, .blueprint-pattern-fine::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(
+        600px circle at var(--grid-x, 50%) var(--grid-y, 50%),
+        rgba(194, 202, 175, 0.04),
+        transparent 70%
+    );
+    z-index: 1;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.blueprint-pattern:hover::after, .blueprint-pattern-fine:hover::after {
+    opacity: 1;
+}
+
+/* Search Modal Animated Transitions */
+#search-modal {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 200;
+    display: flex !important;
+}
+
+#search-modal.hidden {
+    display: none !important;
+}
+
+#search-modal.is-active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+#search-modal > div:first-child {
+    opacity: 0;
+    transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+#search-modal.is-active > div:first-child {
+    opacity: 1;
+}
+
+#search-modal > div:last-child {
+    transform: translateY(-50px) scale(0.95);
+    opacity: 0;
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), 
+                opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+#search-modal.is-active > div:last-child {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+}
+
+/* Product card entering & exiting animations */
+.product-card {
+    transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease !important;
+    will-change: opacity, transform;
+}
+
+.product-card.exiting {
+    opacity: 0 !important;
+    transform: scale(0.9) translateY(15px) !important;
+    pointer-events: none !important;
+}
+
+.product-card.entering {
+    opacity: 0 !important;
+    transform: scale(0.9) translateY(15px) !important;
+}
+
+/* Wishlist Button States (Clean CSS) */
+.wishlist-btn .broken-heart {
+    display: none !important;
+    transition: transform 0.2s ease;
+}
+
+.wishlist-btn.is-active .main-heart {
+    display: none !important;
+}
+
+.wishlist-btn.is-active .broken-heart {
+    display: block !important;
+    color: #ff6b6b !important; /* Rojo vibrante del tema */
+}
+
+.wishlist-btn.is-active:hover .broken-heart {
+    transform: scale(1.1) rotate(-8deg);
+}
+
+/* FAQ Accordion Transitions */
+.faq-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.faq-item.is-open .faq-content {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.faq-icon {
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.faq-item.is-open .faq-icon {
+    transform: rotate(180deg);
+}
+
+/* ==========================================================================
+   FASE 2: MEJORAS ESTÉTICAS Y DE INTERACCIÓN DEL CATÁLOGO
+   ========================================================================== */
+
+/* 1. Checkboxes Tácticos HUD */
+.terminal-sidebar input[type="checkbox"] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px !important;
+    height: 16px !important;
+    border: 1px solid rgba(144, 145, 136, 0.4) !important;
+    background: rgba(18, 20, 22, 0.6) !important;
+    position: relative;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    outline: none !important;
+}
+
+.terminal-sidebar input[type="checkbox"]::before {
+    content: '';
+    position: absolute;
+    inset: 3px;
+    background-color: #c2caaf; /* Color primario */
+    transform: scale(0);
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.terminal-sidebar input[type="checkbox"]:checked {
+    border-color: #c2caaf !important;
+    box-shadow: 0 0 10px rgba(194, 202, 175, 0.4);
+}
+
+.terminal-sidebar input[type="checkbox"]:checked::before {
+    transform: scale(1);
+}
+
+.terminal-sidebar label:hover input[type="checkbox"] {
+    border-color: #ffb693 !important; /* Acento secundario */
+    box-shadow: 0 0 8px rgba(255, 182, 147, 0.2);
+}
+
+/* 2. Deslizador de Precios Táctico */
+input[type="range"]#price-range {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 4px !important;
+    background: rgba(144, 145, 136, 0.2) !important;
+    outline: none;
+    border: none !important;
+    position: relative;
+    overflow: visible;
+}
+
+/* Track */
+input[type="range"]#price-range::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 4px;
+    background: rgba(144, 145, 136, 0.2);
+}
+
+/* Thumb */
+input[type="range"]#price-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px !important;
+    height: 16px !important;
+    border: 2px solid #ffb693 !important; /* Secundario */
+    background: #121416 !important;
+    border-radius: 0px !important;
+    cursor: pointer;
+    box-shadow: 0 0 8px rgba(255, 182, 147, 0.5);
+    transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.15s;
+    margin-top: -6px;
+}
+
+input[type="range"]#price-range::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+    background: #ffb693 !important;
+    box-shadow: 0 0 15px rgba(255, 182, 147, 0.8);
+}
+
+input[type="range"]#price-range::-moz-range-thumb {
+    width: 16px !important;
+    height: 16px !important;
+    border: 2px solid #ffb693 !important;
+    background: #121416 !important;
+    border-radius: 0px !important;
+    cursor: pointer;
+    box-shadow: 0 0 8px rgba(255, 182, 147, 0.5);
+    transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.15s;
+}
+
+input[type="range"]#price-range::-moz-range-thumb:hover {
+    transform: scale(1.2);
+    background: #ffb693 !important;
+    box-shadow: 0 0 15px rgba(255, 182, 147, 0.8);
+}
+
+/* Parpadeo Neon de Calibración */
+@keyframes neonBlink {
+    0%, 100% {
+        opacity: 1;
+        text-shadow: 0 0 8px rgba(255, 182, 147, 0.8);
+    }
+    50% {
+        opacity: 0.6;
+        text-shadow: 0 0 2px rgba(255, 182, 147, 0.2);
+    }
+}
+.neon-blink {
+    animation: neonBlink 0.15s infinite;
+}
+
+/* 3. Escáner Láser de Radar */
+@keyframes radarSweep {
+    0% {
+        top: 0%;
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        top: 100%;
+        opacity: 0;
+    }
+}
+
+.radar-scanning {
+    animation: radarSweep 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+/* 4. Corchetes de Enfoque (Target Brackets) */
+.target-hud div {
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s;
+}
+
+.product-card:hover .target-hud div {
+    border-color: #ffb693 !important; /* Brillo secundario al enfocar */
+}
+
+/* Desplazamientos específicos de corchetes */
+.product-card:hover .target-hud .top-left {
+    transform: translate(2px, 2px);
+}
+.product-card:hover .target-hud .top-right {
+    transform: translate(-2px, 2px);
+}
+.product-card:hover .target-hud .bottom-left {
+    transform: translate(2px, -2px);
+}
+.product-card:hover .target-hud .bottom-right {
+    transform: translate(-2px, -2px);
+}
+
+/* 5. Selector táctico de prioridad (HUD dropdown) */
+#priority-select,
+.tactical-select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    min-width: 200px;
+    padding: 0.625rem 2.75rem 0.625rem 1rem;
+    background-color: rgba(18, 20, 22, 0.9);
+    border: 1px solid rgba(144, 145, 136, 0.3);
+    color: #e2e3de;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    cursor: pointer;
+    transition: border-color 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+                background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M7 10l5 5 5-5' stroke='%23c2caaf' stroke-width='2' stroke-linecap='square'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.625rem center;
+    background-size: 1.125rem;
+}
+
+#priority-select:hover,
+.tactical-select:hover {
+    border-color: rgba(194, 202, 175, 0.55);
+    background-color: rgba(26, 28, 30, 0.95);
+    box-shadow: 0 0 12px rgba(194, 202, 175, 0.12);
+}
+
+#priority-select:focus,
+.tactical-select:focus {
+    outline: none;
+    border-color: #c2caaf;
+    box-shadow: 0 0 16px rgba(194, 202, 175, 0.22);
+}
+
+#priority-select option,
+.tactical-select option {
+    background-color: #1a1c1e;
+    color: #e2e3de;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* 6. Alternador de Diseño (Vista de Lista) */
+#catalog-container.catalog-list-view {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+}
+
+#catalog-container.catalog-list-view .product-card {
+    flex-direction: row !important;
+    align-items: center !important;
+    padding: 16px 24px !important;
+    min-height: 160px;
+}
+
+/* Reorganizar contenedor de Imagen en Lista */
+#catalog-container.catalog-list-view .product-card__image-container {
+    width: 140px !important;
+    height: 140px !important;
+    margin-bottom: 0 !important;
+    margin-right: 24px !important;
+    aspect-ratio: auto !important;
+    flex-shrink: 0 !important;
+}
+
+/* Reorganizar Meta Area (Textos) en Lista */
+#catalog-container.catalog-list-view .product-card__content {
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    gap: 32px;
+}
+
+/* Alinear títulos y precios de forma horizontal en Lista */
+#catalog-container.catalog-list-view .product-card__title {
+    margin-bottom: 0 !important;
+    max-width: 400px;
+    text-align: left;
+}
+
+#catalog-container.catalog-list-view .product-card__actions {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    border-top: none !important;
+    flex-shrink: 0 !important;
+    gap: 24px;
+}
+
+/* Adaptabilidad móvil para la vista de lista */
+@media (max-width: 640px) {
+    #catalog-container.catalog-list-view .product-card {
+        flex-direction: column !important;
+        align-items: stretch !important;
+    }
+    #catalog-container.catalog-list-view .product-card__image-container {
+        width: 100% !important;
+        height: auto !important;
+        aspect-ratio: 1/1 !important;
+        margin-right: 0 !important;
+        margin-bottom: 16px !important;
+    }
+    #catalog-container.catalog-list-view .product-card__content {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 16px;
+    }
+    #catalog-container.catalog-list-view .product-card__actions {
+        border-t: 1px solid rgba(144, 145, 136, 0.1) !important;
+        padding-top: 16px !important;
+        width: 100% !important;
+    }
+}

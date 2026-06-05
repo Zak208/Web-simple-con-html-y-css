@@ -5,52 +5,66 @@
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>Privacidad | NEXUS AIRSOFT</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Estilos Globales -->
     <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Configuración Global y Lógica -->
+    <script src="assets/js/utils.js"></script>
     <script src="assets/js/main.js"></script>
     <script src="assets/js/cart.js" defer></script>
+    <script src="assets/js/scroll-animations.js" defer></script>
 </head>
 <body class="bg-background text-on-background font-body selection:bg-tertiary">
-    <div id="main-header"></div>
+    <!-- Barra de Navegación Principal (inyectada por JS) -->
+    <header id="main-header"></header>
     
     <main class="min-h-screen pt-32 pb-20 px-8 max-w-4xl mx-auto">
-        <header class="mb-16 border-l-4 border-secondary pl-6">
+        
+        <!-- =========================================================
+             CABECERA (Hero Section)
+             ========================================================= -->
+        <header class="mb-16 border-l-4 border-secondary pl-6 reveal-3d-left">
             <h1 class="font-headline text-5xl md:text-7xl font-black text-on-surface uppercase tracking-tighter">PRIVACIDAD</h1>
-            <p class="text-outline uppercase tracking-[0.2em] text-[10px] font-black mt-2">Protocolos de seguridad y tratamiento de datos</p>
+            <p class="text-outline uppercase tracking-[0.2em] text-[10px] font-black mt-2 hud-typing">Protocolos de seguridad y tratamiento de datos</p>
         </header>
 
-        <article class="prose prose-invert max-w-none space-y-12 text-on-surface-variant font-body">
-            <section>
+        <!-- =========================================================
+             CONTENIDO DE POLÍTICA (Privacy Content)
+             ========================================================= -->
+        <article class="prose prose-invert max-w-none space-y-12 text-on-surface-variant font-body perspective-container stagger-container">
+            <section class="reveal-3d">
                 <h2 class="text-on-surface font-headline font-black text-2xl uppercase mb-4 tracking-tight">1. Recolección de Inteligencia</h2>
                 <p>NEXUS AIRSOFT opera bajo estricta confidencialidad. Los datos personales capturados se utilizan exclusivamente para la gestión de suministros y logística de despliegue.</p>
             </section>
             
-            <section>
+            <section class="reveal-3d">
                 <h2 class="text-on-surface font-headline font-black text-2xl uppercase mb-4 tracking-tight">2. Encriptación de Datos</h2>
                 <p>Toda la información de pago y datos de operador se procesan mediante túneles AES-256. No almacenamos datos de tarjetas de crédito en nuestros servidores locales; utilizamos pasarelas de pago blindadas con certificación PCI-DSS Nivel 1.</p>
             </section>
 
-            <section>
+            <section class="reveal-3d">
                 <h2 class="text-on-surface font-headline font-black text-2xl uppercase mb-4 tracking-tight">3. Sensores de Navegación (Cookies)</h2>
                 <p>Nuestra plataforma utiliza "cookies" y otros sensores de datos para recordar tu configuración de equipo, persistencia del carrito y preferencias de navegación. Estos datos son anónimos y se purgan tras 30 días de inactividad operativa.</p>
             </section>
 
-            <section>
+            <section class="reveal-3d">
                 <h2 class="text-on-surface font-headline font-black text-2xl uppercase mb-4 tracking-tight">4. Enlace con Terceros</h2>
                 <p>Solo compartimos inteligencia con socios logísticos (transporte) estrictamente necesarios para el cumplimiento de la misión. Nunca venderemos tus datos de despliegue a agencias externas de marketing.</p>
             </section>
 
-            <section>
+            <section class="reveal-3d">
                 <h2 class="text-on-surface font-headline font-black text-2xl uppercase mb-4 tracking-tight">5. Derechos del Operador</h2>
                 <p>Tienes derecho a la extracción, rectificación y eliminación total de tu expediente en NEXUS AIRSOFT. Para iniciar este protocolo de "Borrado de Huella", contacta con nuestro oficial de protección de datos.</p>
             </section>
 
-            <section class="bg-surface-container p-8 border-l-2 border-primary">
-                <p class="text-xs font-mono uppercase tracking-widest text-primary italic">"Tu identidad es tu mayor activo. Nosotros lo protegemos."</p>
+            <section class="bg-surface-container p-8 border-l-2 border-primary reveal-3d tilt-3d">
+                <p class="text-xs font-mono uppercase tracking-widest text-primary italic z-depth-1">"Tu identidad es tu mayor activo. Nosotros lo protegemos."</p>
                 <p class="text-[9px] text-outline mt-4">Actualizado según protocolo RGPD v2.0 - Ciclo Operativo 2026</p>
             </section>
         </article>
     </main>
 
-    <div id="main-footer"></div>
+    <!-- Pie de Página (inyectado por JS) -->
+    <footer id="main-footer"></footer>
 </body>
 </html>

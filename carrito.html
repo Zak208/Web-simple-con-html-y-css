@@ -7,21 +7,30 @@
     <title>Arsenal | NEXUS AIRSOFT</title>
 
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Estilos Globales -->
     <link rel="stylesheet" href="assets/css/style.css">
 
+    <!-- Configuración Global y Lógica -->
+    <script src="assets/js/utils.js"></script>
     <script src="assets/js/main.js"></script>
     <script src="assets/js/cart.js" defer></script>
+    <script src="assets/js/scroll-animations.js" defer></script>
 </head>
 
 <body
     class="bg-background text-on-background font-body selection:bg-tertiary selection:text-on-tertiary overflow-x-hidden">
     <div class="noise-overlay fixed inset-0 pointer-events-none z-[100]"></div>
 
-    <div id="main-header"></div>
+    <!-- Barra de Navegación Principal (inyectada por JS) -->
+    <header id="main-header"></header>
 
-    <!-- Contenedor principal con Flexbox para empujar el footer -->
+    <!-- Contenedor principal con Flexbox para empujar el footer hacia abajo -->
     <div class="flex flex-col min-h-screen">
         <main class="flex-grow pt-32 pb-20 px-8 max-w-7xl mx-auto w-full">
+            
+            <!-- =========================================================
+                 CABECERA DEL CARRITO
+                 ========================================================= -->
             <header class="mb-12 border-l-4 border-tertiary pl-6">
                 <h1 class="font-headline text-5xl md:text-7xl font-black text-on-surface uppercase tracking-tighter">TU
                     ARSENAL</h1>
@@ -30,13 +39,20 @@
             </header>
 
             <div class="grid grid-cols-1 lg:grid-cols-10 gap-16">
-                <!-- Lista de productos -->
+                
+                <!-- =========================================================
+                     LISTA DE PRODUCTOS (Inyectada dinámicamente)
+                     Los items seleccionados se muestran aquí
+                     ========================================================= -->
                 <div class="lg:col-span-6 space-y-6" id="cart-items">
-                    <!-- Inyectado por cart.js -->
+                    <!-- Esqueleto de carga inicial -->
                     <div class="h-64 bg-surface-container-low animate-pulse"></div>
                 </div>
 
-                <!-- Resumen Táctico -->
+                <!-- =========================================================
+                     RESUMEN TÁCTICO (Checkout)
+                     Muestra el subtotal, envío y botón de confirmar despliegue
+                     ========================================================= -->
                 <div class="lg:col-span-4 h-fit sticky top-32">
                     <div class="bg-surface-container p-10 border border-outline-variant/10 relative overflow-hidden">
                         <div
@@ -90,7 +106,8 @@
             </div>
         </main>
 
-        <div id="main-footer"></div>
+        <!-- Pie de Página (inyectado por JS) -->
+        <footer id="main-footer"></footer>
     </div>
 
     <script>

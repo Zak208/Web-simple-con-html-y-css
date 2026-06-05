@@ -6,19 +6,27 @@
     <title>Perfil | NEXUS AIRSOFT</title>
     
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Estilos Globales -->
     <link rel="stylesheet" href="assets/css/style.css">
     
+    <!-- Configuración Global y Lógica -->
+    <script src="assets/js/utils.js"></script>
     <script src="assets/js/main.js"></script>
     <script src="assets/js/cart.js" defer></script>
+    <script src="assets/js/scroll-animations.js" defer></script>
 </head>
 
 <body class="bg-background text-on-background font-body selection:bg-tertiary selection:text-on-tertiary overflow-x-hidden">
     <div class="noise-overlay fixed inset-0 pointer-events-none z-[100]"></div>
     
-    <div id="main-header"></div>
+    <!-- Barra de Navegación Principal (inyectada por JS) -->
+    <header id="main-header"></header>
 
     <main class="pt-32 pb-20 min-h-screen px-6 md:px-12 max-w-7xl mx-auto">
-        <!-- Dashboard Header -->
+        
+        <!-- =========================================================
+             CABECERA DEL PANEL (Dashboard Header)
+             ========================================================= -->
         <header class="mb-12 border-l-4 border-secondary pl-6">
             <h1 class="text-4xl md:text-6xl font-black font-headline tracking-tighter uppercase mb-2">PANEL DE OPERADOR</h1>
             <div class="flex items-center gap-4 text-primary text-xs font-label tracking-widest uppercase">
@@ -29,7 +37,11 @@
         </header>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-            <!-- Sidebar Navigation -->
+            
+            <!-- =========================================================
+                 MENÚ LATERAL (Sidebar Navigation)
+                 Navegación interna del panel
+                 ========================================================= -->
             <aside class="lg:col-span-3 space-y-6">
                 <nav class="flex flex-col gap-1">
                     <a href="#personal-data" class="bg-surface-container-high text-on-surface p-4 flex items-center gap-3 border-r-4 border-primary transition-all">
@@ -61,9 +73,13 @@
                 </div>
             </aside>
 
-            <!-- Main Content Area -->
+            <!-- =========================================================
+                 ÁREA DE CONTENIDO PRINCIPAL (Main Content Area)
+                 Secciones que se muestran al navegar por el panel
+                 ========================================================= -->
             <div class="lg:col-span-9 space-y-16 scroll-smooth">
-                <!-- Section: Personal Data -->
+                
+                <!-- Sección: Datos Personales (Personal Data) -->
                 <section id="personal-data" class="bg-surface-container p-8 border border-outline-variant/10">
                     <h2 class="font-headline text-xl font-black uppercase tracking-widest mb-10 flex items-center gap-4">
                         <span class="w-12 h-1 bg-primary"></span>
@@ -94,7 +110,7 @@
                     </form>
                 </section>
 
-                <!-- Section: Order History -->
+                <!-- Sección: Historial de Pedidos (Order History) -->
                 <section id="order-history" class="pt-8">
                     <h2 class="font-headline text-xl font-black uppercase tracking-widest mb-8 flex items-center gap-4">
                         <span class="w-12 h-1 bg-primary"></span>
@@ -107,7 +123,7 @@
                     </div>
                 </section>
 
-                <!-- Section: Invoices -->
+                <!-- Sección: Facturas y Documentación (Invoices) -->
                 <section id="invoices" class="pt-8">
                     <h2 class="font-headline text-xl font-black uppercase tracking-widest mb-8 flex items-center gap-4">
                         <span class="w-12 h-1 bg-primary"></span>
@@ -122,7 +138,8 @@
         </div>
     </main>
 
-    <div id="main-footer"></div>
+    <!-- Pie de Página (inyectado por JS) -->
+    <footer id="main-footer"></footer>
 
     <style>
         html { scroll-behavior: smooth; }

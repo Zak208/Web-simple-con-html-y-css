@@ -1,69 +1,325 @@
 [
   {
-    "id": "fus-001",
-    "nombre": "MK18 MOD1 GBB - Black Edition",
-    "precio": 450.0,
-    "precio_original": 450.0,
-    "rebaja": "10%",
-    "imagen": "imagenes/pis-002_extra_0.png",
-    "imagenes": [
-      "imagenes/fus-001_extra_1.png",
-      "imagenes/fus-001_extra_2.png",
-      "imagenes/fus-001_extra_3.png"
-    ],
-    "descripcion": "Descripción por defecto. Modifica este texto para añadir información relevante.",
-    "categoria": "Fusiles",
-    "plataforma": "N/A",
-    "construccion": "N/A",
-    "velocidad_de_salida": "N/A",
-    "capacidad_del_cargador": "N/A",
-    "longitud_total": "N/A",
-    "modo_de_disparo": "N/A",
-    "sistema_blowback": "N/A",
-    "peso": "N/A",
-    "cañon_interno": "N/A",
-    "unidad_de_hop_up": "N/A",
-    "destacado": true
-  },
-  {
     "id": "pis-001",
-    "nombre": "SIG SAUER P320 M18 GBB",
-    "precio": 165.0,
-    "precio_original": 165.0,
+    "nombre": "GLOCK 33 ADVANCE WE GBB AIRSOFT BLACK",
+    "precio": 116.99,
+    "precio_original": 129.95,
     "rebaja": "10%",
-    "imagen": "imagenes/pis-001_main.png",
+    "imagen": "imagenes/1.1.1.jpg",
     "imagenes": [
-      "imagenes/pis-001_extra_1.png",
-      "imagenes/pis-001_extra_2.png",
-      "imagenes/pis-001_extra_3.png"
+      "imagenes/1.1.1.jpg",
+      "imagenes/1.1.2.jpg"
     ],
-    "descripcion": "Descripción por defecto. Modifica este texto para añadir información relevante.",
+    
+    "descripcion": "Pistola compacta y precisa para airsoft. La Glock 33 Advance WE es una pistola de airsoft diseñada para jugadores que buscan una réplica compacta, ágil y con un alto nivel de realismo. Su tamaño contenido y su equilibrio general la convierten en una opción ideal tanto como arma principal en partidas CQB como réplica secundaria para configuraciones más exigentes.\n\nEsta versión combina una corredera metálica con un cuerpo de polímero, logrando una excelente relación entre resistencia y maniobrabilidad. El resultado es una pistola sólida en mano, cómoda en el desenfunde y fácil de controlar incluso en situaciones de estrés.",
     "categoria": "Pistolas",
-    "plataforma": "N/A",
-    "construccion": "N/A",
-    "velocidad_de_salida": "N/A",
-    "capacidad_del_cargador": "N/A",
-    "longitud_total": "N/A",
-    "modo_de_disparo": "N/A",
-    "sistema_blowback": "N/A",
-    "peso": "N/A",
-    "cañon_interno": "N/A",
-    "unidad_de_hop_up": "N/A",
+    "plataforma": "Glock (Estilo G33 Advance / 'Ghost in the Shell')",
+    "construccion": "Corredera de metal y cuerpo de polímero (plástico de alta resistencia)",
+    "velocidad_de_salida": "Aprox. 300 - 330 FPS (con gas Green Gas y bola de 0.20g)",
+    "capacidad_del_cargador": "25 + 1 balas (cargador incluido) / Compatible con cargadores de WE G19, G26 y los de 50 balas",
+    "longitud_total": "210 - 215 mm",
+    "modo_de_disparo": "Semiautomático (Solo seguro y semiautomático). *Nota: Algunas fuentes mencionan una versión con ráfaga/tiro completo, pero la mayoría coinciden en Semi",
+    "sistema_blowback": "Gas Blowback (GBB) con retroceso realista",
+    "peso": "Aprox. 760 gramos (con el cargador puesto)",
+    "cañon_interno": "93 mm",
+    "unidad_de_hop_up": "Ajustable (Hop-Up regulable para modificar la trayectoria de la bola)",
+    "destacado": true
+
+  },
+
+
+  {
+    "id": "pis-002",
+    "nombre": "Heckler & Koch USP",
+    "precio": 154.95,
+    "precio_original": 154.95,
+    "rebaja": "0%",
+    "imagen": "imagenes/1.2.jpg",
+    "imagenes": [
+      "imagenes/1.2.jpg"
+    ],
+    "descripcion": "La Heckler & Koch USP se conoció inicialmente como P8, nomenclatura que sigue usando el ejército alemán. Aunque se ha hecho popular bajo el nombre de USP y ahora la usan numerosas unidades policiales y militares en todo el mundo. Esta réplica semiautomática de CO2 usa bombonas de 12 g alojadas en su cargador con capacidad para 22 bbs, ofreciéndonos una velocidad media de 130 m/s [citation:2][citation:3][citation:5].",
+    "categoria": "Pistolas",
+    "plataforma": "Heckler & Koch USP (Universal Self-loading Pistol) / P8",
+    "construccion": "Corredera metálica (fija) y cuerpo de polímero de alta resistencia",
+    "velocidad_de_salida": "130 m/s (aprox. 427 FPS con bola de 0.20g)",
+    "capacidad_del_cargador": "22 bolas (BBs de acero)",
+    "longitud_total": "192 mm",
+    "modo_de_disparo": "Semiautomático (Solo doble acción / DAO)",
+    "sistema_blowback": "Non-Blowback (NBB) - Sin retroceso",
+    "peso": "1005 gramos (con cargador)",
+    "cañon_interno": "114 mm",
+    "unidad_de_hop_up": "No aplicable (sistema para BBs de acero 4.5mm)",
     "destacado": true
   },
+
+
+  {
+    "id": "pis-003",
+    "nombre": "Tokyo Marui Desert Eagle 50AE",
+    "precio": 179.95,
+    "precio_original": 179.95,
+    "rebaja": "0%",
+    "imagen": "imagenes/1.3.1.jpg",
+    "imagenes": [
+      "imagenes/1.3.1.jpg",
+      "imagenes/1.3.2.jpg"
+    ],
+    "descripcion": "La Tokyo Marui Desert Eagle 50AE es una réplica de airsoft de alta calidad que reproduce fielmente el icónico pistolón semiautomático. Construida con materiales ABS de alta resistencia y refuerzos metálicos, ofrece un peso realista de más de 1kg y un blowback contundente. Es conocida por su fiabilidad, precisión y por incluir un número de serie único grabado, lo que aumenta su valor como réplica coleccionable. Ideal para jugadores que buscan una secundaria imponente y con gran presencia en el campo.",
+    "categoria": "Pistolas",
+    "plataforma": "Desert Eagle (Magnum Research / IMI)",
+    "construccion": "ABS de alta resistencia con refuerzos metálicos (ABS Metal) y corredera metálica",
+    "velocidad_de_salida": "280 - 300 FPS (con gas Abbey 144a y bola de 0.20g)",
+    "capacidad_del_cargador": "27 + 1 balas",
+    "longitud_total": "270 mm",
+    "modo_de_disparo": "Semiautomático (Safe/Semi)",
+    "sistema_blowback": "Gas Blowback (GBB) con retroceso potente",
+    "peso": "1160 gramos",
+    "cañon_interno": "112 mm (aproximadamente)",
+    "unidad_de_hop_up": "Hop-Up ajustable (sistema TM estándar)",
+    "destacado": true
+  },
+
+
+  {
+    "id": "pis-004",
+    "nombre": "REVOLVER TOKYO MARUI SAA.45 CIVILIAN 4 3/4 INCH - NEGRO",
+    "precio": 149.95,
+    "precio_original": 149.95,
+    "rebaja": "0%",
+    "imagen": "imagenes/1.4.1.jpg",
+    "imagenes": [
+      "imagenes/1.4.1.jpg",
+      "imagenes/1.4.2.jpg",
+      "imagenes/1.4.3.jpg",
+      "imagenes/1.4.4.jpg",
+      "imagenes/1.4.5.jpg"
+    ],
+    "descripcion": "El SAA.45 Civilian 4 ¾ Inch de Tokyo Marui es una réplica de revólver accionada por muelle, inspirada en el mítico Colt Single Action Army, más conocido como \"Peacemaker\". Este emblemático revólver, presentado en 1873, fue una de las armas más populares del viejo oeste estadounidense gracias a su fiabilidad.\n\nEste revólver funciona mediante accionamiento por muelle, sin necesidad de gas, CO2 o baterías. Solo necesitas recargar cada vaina con una BB, insertarla en el tambor, amartillar y disparar. Su sistema sencillo y constante lo convierte en una réplica fiable y sin dependencias externas.\n\nFabricado en polímero de alta densidad con refuerzo metálico interno, ofrece una gran rigidez estructural con un peso muy reducido, ideal para llevar durante horas sin incomodidad. Perfecto para partidas de rol o como secundaria elegante y diferente.\n\nEste modelo incorpora Hop-Up variable, permitiéndote utilizar bolas entre 0.12g y 0.20g, adaptándose así a tu estilo de juego y preferencias de tiro.\n\nLa estética del legendario revólver del oeste cobra vida con los acabados negros sobrios y elegantes. Un modelo clásico, con tecnología moderna y calidad Tokyo Marui garantizada.",
+    "categoria": "Pistolas",
+    "plataforma": "Colt Single Action Army (SAA) \"Peacemaker\" (Calibre .45)",
+    "construccion": "Polímero de alta densidad con refuerzo interno metálico",
+    "velocidad_de_salida": "No especificada (aprox. 200-250 FPS según dependencia de muelle)",
+    "capacidad_del_cargador": "6 BBs (tambor rotatorio)",
+    "longitud_total": "266 mm",
+    "modo_de_disparo": "Acción simple (Single Action) - Amartillar manualmente antes de cada disparo",
+    "sistema_blowback": "No aplicable (sistema de muelle, sin blowback)",
+    "peso": "434 gramos",
+    "cañon_interno": "70 mm (cañón de 4 ¾ pulgadas)",
+    "unidad_de_hop_up": "Hop-Up variable (ajustable, compatible con BBs de 0.12g a 0.20g)",
+    "destacado": true
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": "fus-001",
+    "nombre": "AEG CM16 RAIDER 2.0 G&G (EGC-16P-R20-BNB-NCM)",
+    "precio": 215.90,
+    "precio_original": 215.90,
+    "rebaja": "0%",
+    "imagen": "imagenes/2.1.3.jpg",
+    "imagenes": [
+      "imagenes/2.1.1.jpg",
+      "imagenes/2.1.2.jpg",
+      "imagenes/2.1.3.jpg",
+      "imagenes/2.1.4.jpg"
+    ],
+     "descripcion": "El AEG CM16 RAIDER 2.0 G&G es un fusil eléctrico pensado para jugadores que buscan una réplica equilibrada, resistente y práctica. Su plataforma tipo AR/M4 ofrece una ergonomía conocida, manejo ágil y gran versatilidad para distintos estilos de juego.\n\nCuenta con Hop-Up ajustable y prescinde de Blowback para mantener una mecánica sencilla y fiable. Su cuerpo de polímero reforzado combina resistencia con un peso moderado de 2330 g, ideal para largas jornadas.\n\nIncluye un cargador de alta capacidad de 450 bolas, cañón interno de 275 mm (6.03 mm) y rodamientos de 8 mm. La velocidad de salida es de 90-100 m/s, recomendándose el uso de bolas de 0.25g para una mejor estabilidad y precisión.",
+    "categoria": "Fusiles",
+    "plataforma": "AR / M4 (Carabina)",
+    "construccion": "Cuerpo de polímero reforzado",
+    "velocidad_de_salida": "90 - 100 m/s (aprox. 295 - 328 FPS)",
+    "capacidad_del_cargador": "450 bolas (cargador de alta capacidad incluido)",
+    "longitud_total": "715 mm",
+    "modo_de_disparo": "Seguro / Semiautomático / Automático (Safe/Semi/Auto)",
+    "sistema_blowback": "No (Non-blowback)",
+    "peso": "2330 gramos",
+    "cañon_interno": "275 mm (diámetro 6.03 mm)",
+    "unidad_de_hop_up": "Sí, ajustable",
+    "destacado": true
+  },
+
+
+  {
+    "id": "fus-002",
+    "nombre": "HK416 A5 AEG HECKLER & KOCH",
+    "precio": 650.00,
+    "precio_original": 650.00,
+    "rebaja": "0%",
+    "imagen": "imagenes/2.2.1.jpg",
+    "imagenes": [
+      "imagenes/2.2.1.jpg",
+      "imagenes/2.2.2.jpg",
+      "imagenes/2.2.3.jpg"
+    ],
+     "descripcion": "Con su atención al detalle y su apariencia llamativa, la HK416 A5 es una de las armas más populares en el mundo del airsoft. El rifle de asalto es ambidiestro y viene con un MOSFET integrado. Gracias a su energía de disparo y bozal ajustable de 1 julio, cada bola disparada alcanzará su objetivo.\n\nCuenta con cañón de longitud ajustable (720 - 805 mm), cargador de alta capacidad de 300 disparos y un peso de 2970 g que aporta solidez y realismo. Su plataforma HK416 combina la estética del famoso fusil alemán con la fiabilidad mecánica necesaria para partidas exigentes.\n\nIdeal para jugadores que buscan una réplica robusta, ambidiestra y con electrónica integrada (MOSFET) para proteger los contactos y mejorar la respuesta del gatillo, especialmente usando baterías LiPo.",
+    "categoria": "Fusiles",
+    "plataforma": "Heckler & Koch HK416 A5",
+    "construccion": "No especificado (típicamente aleación metálica + polímero)",
+    "velocidad_de_salida": "Ajustable a 1 Julio (aprox. 328 - 345 FPS con bola de 0.20g)",
+    "capacidad_del_cargador": "300 disparos (cargador de alta capacidad incluido)",
+    "longitud_total": "720 - 805 mm (cañón ajustable/retráctil)",
+    "modo_de_disparo": "Seguro / Semiautomático / Automático (Safe/Semi/Auto)",
+    "sistema_blowback": "No especificado (normalmente No blowback en este tipo de réplicas)",
+    "peso": "2970 gramos",
+    "cañon_interno": "No especificado",
+    "unidad_de_hop_up": "Sí, ajustable",
+    "destacado": true
+  },
+
+
+  {
+    "id": "fus-003",
+    "nombre": "SPECNA ARMS SA-G12 EBB",
+    "precio": 195.50,
+    "precio_original": 195.50,
+    "rebaja": "0%",
+    "imagen": "imagenes/2.3.4.jpg",
+    "imagenes": [
+      "imagenes/2.3.1.jpg",
+      "imagenes/2.3.2.jpg",
+      "imagenes/2.3.3.jpg",
+      "imagenes/2.3.4.jpg",
+      "imagenes/2.3.5.jpg",
+      "imagenes/2.3.6.jpg",
+      "imagenes/2.3.7.jpg"
+    ],
+     "descripcion": "La Specna Arms SA-G12 EBB es una réplica eléctrica diseñada para jugadores que buscan una experiencia de juego más realista sin renunciar a la fiabilidad y facilidad de mantenimiento. Forma parte de la Serie G EDGE™ de Specna Arms, que ofrece un equilibrio sólido entre rendimiento, durabilidad y sensaciones de disparo gracias al sistema EBB (Electric Blow Back).\n\nEste modelo compacto es ideal para CQB y partidas dinámicas. Cuenta con culata plegable, selector ambidiestro y sistema RIS de 22 mm para accesorios. Su construcción combina polímero de alta resistencia, metal y acero en puntos críticos.\n\nIncorpora gearbox V3 reforzada con sistema microstick (preparada para LiPo), sistema de cambio rápido de muelle Enter & Convert™, y EBB desactivables. Velocidad de salida de 380 FPS con hop-up ajustable. Incluye cargador Hi-Cap de 350 bolas. Batería y cargador no incluidos.",
+    "categoria": "Fusiles",
+    "plataforma": "Specna Arms Serie G EDGE™ (formato compacto)",
+    "construccion": "Polímero de alta resistencia + metal + acero en puntos críticos",
+    "velocidad_de_salida": "380 FPS (aprox. 115 m/s con bola de 0.20g)",
+    "capacidad_del_cargador": "350 bolas (cargador Hi-Cap incluido)",
+    "longitud_total": "No especificada (formato compacto con culata plegable)",
+    "modo_de_disparo": "Seguro / Semiautomático / Automático (Safe/Semi/Auto) con selector ambidiestro",
+    "sistema_blowback": "EBB (Electric Blow Back) - Desactivable",
+    "peso": "No especificado",
+    "cañon_interno": "No especificado",
+    "unidad_de_hop_up": "Sí, ajustable",
+    "destacado": false
+  },
+
+
+  {
+    "id": "fus-004",
+    "nombre": "Kriss Vector GBB TAN - krytac",
+    "precio": 179.95,
+    "precio_original": 179.95,
+    "rebaja": "0%",
+    "imagen": "imagenes/2.4.1.jpg",
+    "imagenes": [
+      "imagenes/2.4.1.jpg",
+      "imagenes/2.4.2.jpg",
+      "imagenes/2.4.3.jpg",
+      "imagenes/2.4.4.jpg",
+      "imagenes/2.4.5.jpg",
+      "imagenes/2.4.6.jpg",
+      "imagenes/2.4.7.jpg",
+      "imagenes/2.4.8.jpg",
+      "imagenes/2.4.9.jpg"
+      
+    ],
+    "descripcion": "La Kriss Vector GBB de Krytac es una réplica oficial con licencia de uno de los subfusiles más innovadores del mercado. Esta versión GBB incorpora el revolucionario sistema Super V, que reduce el retroceso percibido y la elevación del cañón, ofreciendo un control excepcional durante el disparo.\n\nCuenta con construcción premium de polímero reforzado con fibra y elementos metálicos CNC. Incluye raíles Picatinny en posiciones superior, inferior y laterales para accesorios. Su mecanismo GBB ofrece un blowback potente y realista.\n\nModos de disparo: semiautomático, ráfaga y automático. Diseño ambidiestro, hop-up ajustable, cañón interno de 120 mm, potencia de 1.04 J (~335 FPS) y cargador con capacidad para 60 BBs. Peso: 2.67 kg. Color: FDE (Tan).",
+    "categoria": "Fusiles",
+    "plataforma": "Kriss Vector (con licencia oficial)",
+    "construccion": "Polímero reforzado con fibra + elementos metálicos CNC",
+    "velocidad_de_salida": "335 FPS (1.04 Julios con bola de 0.20g)",
+    "capacidad_del_cargador": "60 BBs",
+    "longitud_total": "No especificada (formato compacto)",
+    "modo_de_disparo": "Semiautomático / Ráfaga / Automático (Safe/Semi/Burst/Auto)",
+    "sistema_blowback": "GBB (Gas Blowback) con sistema Super V",
+    "peso": "2670 gramos (2.67 kg)",
+    "cañon_interno": "120 mm",
+    "unidad_de_hop_up": "Sí, ajustable",
+    "destacado": false
+  },
+
+
+  {
+    "id": "fus-005",
+    "nombre": "Fusil francotirador Barret M107A1 - Snow Wolf",
+    "precio": 276.10,
+    "precio_original": 276.10,
+    "rebaja": "0%",
+    "imagen": "imagenes/2.5.1.jpg",
+    "imagenes": [
+      "imagenes/2.5.1.jpg",
+      "imagenes/2.5.2.jpg",
+      "imagenes/2.5.3.jpg",
+      "imagenes/2.5.4.jpg",
+      "imagenes/2.5.5.jpg",
+      "imagenes/2.5.6.jpg",
+      "imagenes/2.5.7.jpg",
+      "imagenes/2.5.8.jpg",
+      "imagenes/2.5.9.jpg"
+    ],
+    "descripcion": "El Snow Wolf Barret M107A1 es un fusil de francotirador de airsoft diseñado para quienes buscan una réplica imponente, robusta y con gran presencia en el campo. Destaca por su construcción mayoritariamente metálica y su fidelidad estética al arma real, gracias a la licencia oficial de 6mmPROSHOP.\n\nCuenta con receptores metálicos, cañón exterior metálico, empuñadura de polímero y cargador metálico de 50 bolas. Incluye bocacha apagallamas de polímero, bípode metálico plegable y ajustable, asa de transporte metálica plegable y desmontable, y miras metálicas plegables.\n\nFunciona mediante sistema de cerrojo accionado por muelle, con hop-up ajustable para mejorar alcance y precisión. Longitud total de 1470 mm, cañón interior de 590 mm y peso de 6240 g. Acabado en color arena.",
+    "categoria": "Fusiles",
+    "plataforma": "Barret M107A1 (con licencia oficial de 6mmPROSHOP)",
+    "construccion": "Metal (receptores y cañón exterior) + Polímero (empuñadura y bocacha apagallamas)",
+    "velocidad_de_salida": "No especificada (típicamente 400-500 FPS en este tipo de fusiles)",
+    "capacidad_del_cargador": "50 bolas (cargador metálico de capacidad media)",
+    "longitud_total": "1470 mm",
+    "modo_de_disparo": "Cerrojo (Bolt Action) - Recarga manual tras cada disparo",
+    "sistema_blowback": "No aplicable (sistema de muelle/cerrojo)",
+    "peso": "6240 gramos (6.24 kg)",
+    "cañon_interno": "590 mm",
+    "unidad_de_hop_up": "Sí, ajustable",
+    "destacado": false
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   {
     "id": "acc-001",
-    "nombre": "Mira Holográfica Gen II",
-    "precio": 84.0,
-    "precio_original": 84.0,
+    "nombre": "MIRA RED DOT 558 COATED Negra",
+    "precio": 58.95,
+    "precio_original": 58.95,
     "rebaja": "0%",
-    "imagen": "imagenes/acc-001_main.png",
+    "imagen": "imagenes/3.1.0.jpg",
     "imagenes": [
-      "imagenes/acc-001_extra_1.png",
-      "imagenes/acc-001_extra_2.png",
-      "imagenes/acc-001_extra_3.png"
+      "imagenes/3.1.0.jpg",
+      "imagenes/3.1.1.jpg",
+      "imagenes/3.1.2.jpg"
     ],
-    "descripcion": "Descripción por defecto. Modifica este texto para añadir información relevante.",
+    "descripcion": "Mira Red Dot 558 Coated Negra – precisión táctica para airsoft y exteriores. Óptica 1x con lente multicapa que ofrece visión clara, amplio campo de visión y reducción de reflejos. Incluye retícula holográfica y punto rojo/verde ajustable. Construcción robusta en metal y PE, impermeable, con montaje estable y perfil alto para apuntado rápido y cómodo. Ideal para corta y media distancia.",
     "categoria": "Accesorios",
     "plataforma": "N/A",
     "construccion": "N/A",
@@ -78,18 +334,190 @@
     "destacado": false
   },
   {
-    "id": "equ-001",
-    "nombre": "Chaleco JPC 2.0 Táctico",
-    "precio": 157.5,
-    "precio_original": 157.5,
+    "id": "acc-002",
+    "nombre": "Mira Óptica 4x32 DMR Rhino",
+    "precio": 77.95,
+    "precio_original": 77.95,
     "rebaja": "0%",
-    "imagen": "imagenes/equ-001_main.png",
+    "imagen": "imagenes/3.2.0.jpg",
     "imagenes": [
-      "imagenes/equ-001_extra_1.png",
-      "imagenes/equ-001_extra_2.png",
-      "imagenes/equ-001_extra_3.png"
+      "imagenes/3.2.0.jpg",
+      "imagenes/3.2.1.jpg",
+      "imagenes/3.2.2.jpg"
     ],
-    "descripcion": "Descripción por defecto. Modifica este texto para añadir información relevante.",
+    "descripcion": "Mira Óptica 4x32 DMR Rhino – precisión táctica para airsoft. Ampliación fija 4x con lente de 32 mm y retícula iluminada en rojo, azul o verde (batería CR1620 no incluida). Cuerpo de metal resistente, compacta (155 mm) y ligera (455 g). Totalmente regulable en vertical y horizontal. Montura para carril RIS de 22 mm, con carriles laterales para accesorios y alzas mecánicas con fibra óptica integradas. Incluye llave Allen, manual y paño. Ideal para convertir tu réplica en una auténtica DMR.",
+    "categoria": "Accesorios",
+    "plataforma": "N/A",
+    "construccion": "N/A",
+    "velocidad_de_salida": "N/A",
+    "capacidad_del_cargador": "N/A",
+    "longitud_total": "N/A",
+    "modo_de_disparo": "N/A",
+    "sistema_blowback": "N/A",
+    "peso": "N/A",
+    "cañon_interno": "N/A",
+    "unidad_de_hop_up": "N/A",
+    "destacado": false
+  },
+  {
+    "id": "acc-003",
+    "nombre": "LASER TÁCTICO ROJO FULL METAL - BLACK",
+    "precio": 16.95 ,
+    "precio_original": 16.95 ,
+    "rebaja": "0%",
+    "imagen": "imagenes/3.3.0.jpg",
+    "imagenes": [
+      "imagenes/3.3.0.jpg",
+      "imagenes/3.3.1.jpg"
+    ],
+    "descripcion": "Láser Táctico Rojo Full-Metal – precisión compacta para pistolas con carril estándar. Construcción robusta en metal totalmente negro. Incluye ajustes de viento y elevación para calibrar el punto láser con exactitud. Botón de encendido de fácil acceso y carril inferior adicional para linterna u otros accesorios. Dimensiones reducidas: 60 x 29 x 23 mm. Funciona con batería LR44 (incluida). Viene con llaves de montaje y regulación. Ideal para airsoft y entrenamiento táctico.",
+    "categoria": "Accesorios",
+    "plataforma": "N/A",
+    "construccion": "N/A",
+    "velocidad_de_salida": "N/A",
+    "capacidad_del_cargador": "N/A",
+    "longitud_total": "N/A",
+    "modo_de_disparo": "N/A",
+    "sistema_blowback": "N/A",
+    "peso": "N/A",
+    "cañon_interno": "N/A",
+    "unidad_de_hop_up": "N/A",
+    "destacado": false
+  },
+  {
+    "id": "acc-004",
+    "nombre": "Grip Largo Tan Picatinny - D|BOYS",
+    "precio": 9.95,
+    "precio_original": 9.95,
+    "rebaja": "0%",
+    "imagen": "imagenes/3.4.0.jpg",
+    "imagenes": [
+      "imagenes/3.4.0.jpg",
+      "imagenes/3.4.1.jpg",
+      "imagenes/3.4.2.jpg"
+    ],
+    "descripcion": "Grip Largo Tan Picatinny - D|BOYS - control mejorado y espacio portabatería. Diseño ergonómico de 123 mm de altura, fabricado en polímero reforzado con patrón antideslizante para agarre firme incluso con guantes. Montura estándar Picatinny de 20 mm, compatible con la mayoría de fusiles y subfusiles RIS. Incluye compartimento interno oculto para baterías pequeñas o accesorios. Peso ligero: 120 g. Ideal para partidas intensas, CQB o exterior. Color Tan.",
+    "categoria": "Accesorios",
+    "plataforma": "N/A",
+    "construccion": "N/A",
+    "velocidad_de_salida": "N/A",
+    "capacidad_del_cargador": "N/A",
+    "longitud_total": "N/A",
+    "modo_de_disparo": "N/A",
+    "sistema_blowback": "N/A",
+    "peso": "N/A",
+    "cañon_interno": "N/A",
+    "unidad_de_hop_up": "N/A",
+    "destacado": false
+  },
+  {
+    "id": "acc-005",
+    "nombre": "Cargador Gas 25Bbs para VG1 Series Airsoft",
+    "precio": 19.95,
+    "precio_original": 19.95,
+    "rebaja": "0%",
+    "imagen": "imagenes/3.5.0.jpg",
+    "imagenes": [
+      "imagenes/3.5.0.jpg",
+      "imagenes/3.5.1.jpg",
+      "imagenes/3.5.2.jpg"
+    ],
+    "descripcion": "Cargador de Gas VG1-M – 25 rondas – fiabilidad y construcción full metal para pistolas serie VG1. Capacidad de 25 BBs, compatible con VG1, VG1-A, VG1-B y VG1-P. Funcionamiento mediante gas, color negro táctico y peso de 305 gramos. Ofrece excelente sellado, alimentación fluida y gran durabilidad para uso intensivo en CQB o exterior. Ideal para jugadores exigentes que buscan realismo y rendimiento constante.",
+    "categoria": "Accesorios",
+    "plataforma": "N/A",
+    "construccion": "N/A",
+    "velocidad_de_salida": "N/A",
+    "capacidad_del_cargador": "N/A",
+    "longitud_total": "N/A",
+    "modo_de_disparo": "N/A",
+    "sistema_blowback": "N/A",
+    "peso": "N/A",
+    "cañon_interno": "N/A",
+    "unidad_de_hop_up": "N/A",
+    "destacado": false
+  },
+  {
+    "id": "acc-006",
+    "nombre": "Cargador ARES Mid-Cap 130 Rounds para Serie M110 y AR308",
+    "precio": 84.0,
+    "precio_original": 84.0,
+    "rebaja": "0%",
+    "imagen": "imagenes/3.6.0.jpg",
+    "imagenes": [
+      "imagenes/3.6.0.jpg",
+      "imagenes/3.6.1.jpg",
+      "imagenes/3.6.2.jpg"
+    ],
+    "descripcion": "Cargador ARES Mid-Cap 130 rounds – diseñado específicamente para réplicas serie M110 y AR308 de ARES. Capacidad de 130 BBs con sistema Mid-Cap que ofrece alimentación suave, constante y silenciosa, sin el ruido de los Hicap. Construcción robusta y diseño realista para jugadores que buscan precisión, discreción y autenticidad. Ideal para rifles de francotirador y precisión.",
+    "categoria": "Accesorios",
+    "plataforma": "N/A",
+    "construccion": "N/A",
+    "velocidad_de_salida": "N/A",
+    "capacidad_del_cargador": "N/A",
+    "longitud_total": "N/A",
+    "modo_de_disparo": "N/A",
+    "sistema_blowback": "N/A",
+    "peso": "N/A",
+    "cañon_interno": "N/A",
+    "unidad_de_hop_up": "N/A",
+    "destacado": false
+  },
+  {
+    "id": "acc-007",
+    "nombre": "SILENCIADOR FMA VLTOR FORCE LARGO 198MM NEGRO",
+    "precio": 14.99,
+    "precio_original": 14.99,
+    "rebaja": "0%",
+    "imagen": "imagenes/3.7.0.jpg",
+    "imagenes": [
+      "imagenes/3.7.0.jpg",
+      "imagenes/3.7.1.jpg"
+    ],
+    "descripcion": "Silenciador FMA VLTOR Force Largo 198mm Negro – carácter táctico y estética profesional para tu réplica de airsoft. Fabricado en aluminio ligero y resistente, con acabado negro. Longitud de 198 mm ideal para ocultar cañones internos más largos. Rosca estándar 14 mm CCW, compatible con gran variedad de réplicas. Accesorio dummy (solo estético) que mejora el equilibrio y la apariencia sin añadir peso excesivo. Perfecto para configuraciones personalizadas y partidas con estilo.",
+    "categoria": "Accesorios",
+    "plataforma": "N/A",
+    "construccion": "N/A",
+    "velocidad_de_salida": "N/A",
+    "capacidad_del_cargador": "N/A",
+    "longitud_total": "N/A",
+    "modo_de_disparo": "N/A",
+    "sistema_blowback": "N/A",
+    "peso": "N/A",
+    "cañon_interno": "N/A",
+    "unidad_de_hop_up": "N/A",
+    "destacado": false
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  {
+    "id": "equ-001",
+    "nombre": "CASCO FAST Estilo SF SUPER HIGH CUT NEGRO - EMERSONGEAR",
+    "precio": 58.95,
+    "precio_original": 58.95,
+    "rebaja": "0%",
+    "imagen": "imagenes/4.1.0.jpg",
+    "imagenes": [
+      "imagenes/4.1.0.jpg",
+      "imagenes/4.1.1.jpg",
+      "imagenes/4.1.2.jpg"
+    ],
+    "descripcion": "Casco FAST SF Super High Cut Negro – EmersonGear – plataforma táctica avanzada para airsoft. Diseño Ultra High Cut compatible con headsets, permite usar auriculares tácticos sin quitarte el casco. Incluye soporte metálico frontal para NVG y adaptador para monturas tipo L4G24. Carcasa de ABS resistente, interior con EPS de alta densidad y espuma de memoria. Sistema de ajuste trasero con dial y zonas de ventilación para mayor comodidad. Disponible en tallas S/M (55–59 cm) y L/XL (59–62 cm). Ideal para configuraciones milsim y tácticas avanzadas.",
     "categoria": "Equipamiento",
     "plataforma": "N/A",
     "construccion": "N/A",
@@ -104,19 +532,19 @@
     "destacado": false
   },
   {
-    "id": "snip-001",
-    "nombre": "SRS-A2 Sport 16\"",
-    "precio": 499.0,
-    "precio_original": 499.0,
-    "rebaja": "0%",
-    "imagen": "imagenes/snip-001_main.png",
+   "id": "equ-002",
+    "nombre": "CHALECO LAVC ASSAULT ROC PLATE CARRIER MC - EMERSONGEAR",
+    "precio": 126.75,
+    "precio_original": 169.0,
+    "rebaja": "25%",
+    "imagen": "imagenes/4.2.0.jpg",
     "imagenes": [
-      "imagenes/snip-001_extra_1.png",
-      "imagenes/snip-001_extra_2.png",
-      "imagenes/snip-001_extra_3.png"
+      "imagenes/4.2.0.jpg",
+      "imagenes/4.2.1.jpg",
+      "imagenes/4.2.2.jpg"
     ],
-    "descripcion": "Descripción por defecto. Modifica este texto para añadir información relevante.",
-    "categoria": "Proteccion",
+    "descripcion": "Chaleco LAVC Assault ROC Plate Carrier MC – EmersonGear – portaplacas modular ligero y resistente para airsoft. Integra sistema Laser MOLLE (frontal y trasero) para reducir peso sin sacrificar resistencia, y sistema ROC de liberación rápida. Panel frontal desmontable en EVA con velcro para parches. Compatible con placas tamaño M y paneles tácticos mediante hebilla de 1. Cinturón abdominal con refuerzo y malla de drenaje para ventilación. Material repelente al agua y resistente a la abrasión. Acabado en Multicam (MC). Ideal para configuraciones ligeras o setups completos en partidas exigentes.",
+    "categoria": "Equipamiento",
     "plataforma": "N/A",
     "construccion": "N/A",
     "velocidad_de_salida": "N/A",
@@ -128,5 +556,219 @@
     "cañon_interno": "N/A",
     "unidad_de_hop_up": "N/A",
     "destacado": false
+  },
+  {
+   "id": "equ-003",
+    "nombre": "Chaleco JPC 2.0 Táctico",
+    "precio": 7.50,
+    "precio_original": 7.50,
+    "rebaja": "0%",
+    "imagen": "imagenes/4.3.0.jpg",
+    "imagenes": [
+      "imagenes/4.3.0.jpg",
+      "imagenes/4.3.1.jpg",
+      "imagenes/4.3.2.jpg"
+    ],
+    "descripcion": "Máscara Reaper MK1 Coyote – Corso – protección facial táctica para airsoft. Estructura metálica resistente que protege nariz y boca, con diseño ergonómico y ligero. Excelente ventilación interior que ayuda a reducir el empañamiento de las gafas tácticas. Compatible con la mayoría de gafas de protección. Acabado en color coyote, ideal para equipaciones desérticas, multicam o configuraciones modernas. Talla única. Perfecta para partidas CQB, campos abiertos y largas jornadas de juego.",
+    "categoria": "Equipamiento",
+    "plataforma": "N/A",
+    "construccion": "N/A",
+    "velocidad_de_salida": "N/A",
+    "capacidad_del_cargador": "N/A",
+    "longitud_total": "N/A",
+    "modo_de_disparo": "N/A",
+    "sistema_blowback": "N/A",
+    "peso": "N/A",
+    "cañon_interno": "N/A",
+    "unidad_de_hop_up": "N/A",
+    "destacado": false
+  },
+  {
+    "id": "equ-004",
+    "nombre": "MOCHILA ASSAULT MULTICAM - EMERSONGEAR",
+    "precio": 79.16,
+    "precio_original": 87.95,
+    "rebaja": "10%",
+    "imagen": "imagenes/4.4.0.jpg",
+    "imagenes": [
+      "imagenes/4.4.0.jpg",
+      "imagenes/4.4.1.jpg",
+      "imagenes/4.4.2.jpg"
+    ],
+    "descripcion": "Mochila Táctica Assault Backpack – EmersonGear (Multicam) – transporte funcional y organizado para airsoft y actividades tácticas. Diseño tipo assault backpack con cierre principal de cremallera. Incluye bolsillo frontal de doble cremallera con interior de velcro para organizadores. Sistema MOLLE frontal y lateral para ampliar capacidad con pouches compatibles. Zona de hook & loop para parches. Correas de hombro transpirables y dimensiones ajustables. Acabado en patrón Multicam genuino. Ideal para transportar material, hidratación o accesorios en largas jornadas.",
+    "categoria": "Equipamiento",
+    "plataforma": "N/A",
+    "construccion": "N/A",
+    "velocidad_de_salida": "N/A",
+    "capacidad_del_cargador": "N/A",
+    "longitud_total": "N/A",
+    "modo_de_disparo": "N/A",
+    "sistema_blowback": "N/A",
+    "peso": "N/A",
+    "cañon_interno": "N/A",
+    "unidad_de_hop_up": "N/A",
+    "destacado": false
+  },
+  {
+    "id": "equ-005",
+    "nombre": "Pistolera de pierna Invader Gear",
+    "precio": 17.21,
+    "precio_original": 22.95,
+    "rebaja": "25%",
+    "imagen": "imagenes/4.5.0.jpg",
+    "imagenes": [
+      "imagenes/4.5.0.jpg",
+      "imagenes/4.5.1.jpg"
+    ],
+    "descripcion": "Pistolera de pierna Invader Gear – acceso rápido y seguro a tu pistola secundaria en partidas dinámicas de airsoft. Compatible con la mayoría de pistolas estándar. Sistema de sujeción dual al muslo y cinturón para máxima estabilidad. Fabricada en material resistente (polímero/nylon). Diseño ajustable y cómodo para largas jornadas. Incluye pistolera y correas de sujeción. Ideal para configuraciones tácticas que requieren movilidad y rapidez.",
+    "categoria": "Equipamiento",
+    "plataforma": "N/A",
+    "construccion": "N/A",
+    "velocidad_de_salida": "N/A",
+    "capacidad_del_cargador": "N/A",
+    "longitud_total": "N/A",
+    "modo_de_disparo": "N/A",
+    "sistema_blowback": "N/A",
+    "peso": "N/A",
+    "cañon_interno": "N/A",
+    "unidad_de_hop_up": "N/A",
+    "destacado": false
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  {
+    "id": "muni-001",
+    "nombre": "BOLAS EDGE ULTRA BIO BALL PELLETS 0.25G BLANCO 1KG - SPECNA ARMS",
+    "precio": 15.07,
+    "precio_original": 15.07,
+    "rebaja": "0%",
+    "imagen": "imagenes/5.1.0.jpg",
+    "imagenes": [
+      "imagenes/5.1.0.jpg"
+    ],
+    "descripcion": "Bolas Edge Ultra Bio 0.25g Blanco 1kg – Specna Arms – munición biodegradable de alta calidad para airsoft. Peso de 0.25 gramos, ideal para un equilibrio perfecto entre precisión y alcance. Formato de 1 kg. Color blanco para buena visibilidad en vuelo. Fabricadas con materiales biodegradables, respetuosas con el medio ambiente. Perfectas para partidas en exteriores y entrenamientos donde se requiere rendimiento constante y responsabilidad ecológica.",
+    "categoria": "Municion",
+    "plataforma": "N/A",
+    "construccion": "N/A",
+    "velocidad_de_salida": "N/A",
+    "capacidad_del_cargador": "N/A",
+    "longitud_total": "N/A",
+    "modo_de_disparo": "N/A",
+    "sistema_blowback": "N/A",
+    "peso": "N/A",
+    "cañon_interno": "N/A",
+    "unidad_de_hop_up": "N/A",
+    "destacado": true
+  },
+  {
+    "id": "muni-002",
+    "nombre": "PACK DE MUNICIÓN 0.25G- AIRSOFTYECLA",
+    "precio": 20.90,
+    "precio_original": 25.85,
+    "rebaja": "0%",
+    "imagen": "imagenes/5.2.0.jpg",
+    "imagenes": [
+      "imagenes/5.2.0.jpg"
+    ],
+    "descripcion": "Bolas 0.25g Biodegradables 1kg – AirsoftYecla – el equilibrio perfecto entre estabilidad, alcance y precisión. Gramaje intermedio de 0.25g que proporciona trayectoria uniforme y agrupaciones consistentes. Acabado de alto pulido que reduce la fricción y minimiza atascos. Formato de 1 kg ideal para partidas largas o entrenamientos intensivos. Compatibles con todo tipo de réplicas. Fabricadas con materiales biodegradables, respetuosas con el medio ambiente. Rendimiento fiable sin renunciar al compromiso ecológico.",
+    "categoria": "Municion",
+    "plataforma": "N/A",
+    "construccion": "N/A",
+    "velocidad_de_salida": "N/A",
+    "capacidad_del_cargador": "N/A",
+    "longitud_total": "N/A",
+    "modo_de_disparo": "N/A",
+    "sistema_blowback": "N/A",
+    "peso": "N/A",
+    "cañon_interno": "N/A",
+    "unidad_de_hop_up": "N/A",
+    "destacado": true
+  },
+  {
+    "id": "muni-003",
+    "nombre": "BOLAS 0.25G G&G PERFECT 1KG - 4000BBS",
+    "precio": 19.95,
+    "precio_original": 19.95,
+    "rebaja": "0%",
+    "imagen": "imagenes/5.3.0.jpg",
+    "imagenes": [
+      "imagenes/5.3.0.jpg"
+    ],
+    "descripcion": "Bolas 0.25g G&G Perfect 1kg – 4000 BBs – munición de alta precisión para airsoft. Fabricadas con materiales de alta calidad, acabado pulido y sin imperfecciones para un rendimiento óptimo. Peso de 0.25 g, ideal para réplicas de media y alta potencia, ofreciendo equilibrio perfecto entre alcance, precisión y estabilidad en vuelo. Formato económico de 1 kg (aprox. 4000 bolas). Perfectas para jugadores que buscan consistencia en el campo de juego.",
+    "categoria": "Municion",
+    "plataforma": "N/A",
+    "construccion": "N/A",
+    "velocidad_de_salida": "N/A",
+    "capacidad_del_cargador": "N/A",
+    "longitud_total": "N/A",
+    "modo_de_disparo": "N/A",
+    "sistema_blowback": "N/A",
+    "peso": "N/A",
+    "cañon_interno": "N/A",
+    "unidad_de_hop_up": "N/A",
+    "destacado": true
+  },
+  {
+    "id": "muni-004",
+    "nombre": "Madbull Bolas 0,20g Trazadoras - 2000 Bbs",
+    "precio": 15.95,
+    "precio_original": 15.95,
+    "rebaja": "0%",
+    "imagen": "imagenes/5.4.0.jpg",
+    "imagenes": [
+      "imagenes/5.4.0.jpg"
+    ],
+    "descripcion": "SBote de 2.000 bolas de 0,20 g trazadoras fabricadas por Madbull. Con el uso de un silenciador trazador u otro soporte, las bolas se tornan fluorescentes y puede seguirse su trazada en la oscuridad.",
+    "categoria": "Municion",
+    "plataforma": "N/A",
+    "construccion": "N/A",
+    "velocidad_de_salida": "N/A",
+    "capacidad_del_cargador": "N/A",
+    "longitud_total": "N/A",
+    "modo_de_disparo": "N/A",
+    "sistema_blowback": "N/A",
+    "peso": "N/A",
+    "cañon_interno": "N/A",
+    "unidad_de_hop_up": "N/A",
+    "destacado": true
+  },
+  {
+    "id": "muni-005",
+    "nombre": "Bolas trazadoras 0.20g rojas - G&G",
+    "precio": 15.25,
+    "precio_original": 16.95,
+    "rebaja": "10%",
+    "imagen": "imagenes/5.5.0.jpg",
+    "imagenes": [
+      "imagenes/5.5.0.jpg"
+    ],
+    "descripcion": "Bolas Trazadoras 0.20g Rojas – G&G – munición luminosa para airsoft. Peso de 0.20 g, ideal para réplicas de baja y media potencia. Diámetro preciso de 5.95 ± 0.01 mm. Color rojo brillante para seguimiento visual del disparo en condiciones de poca luz. Formato de aproximadamente 2400 bolas (±0.5%). Perfectas para partidas nocturnas, CQB o para usar con silenciadores trazadores.",
+    "categoria": "Municion",
+    "plataforma": "N/A",
+    "construccion": "N/A",
+    "velocidad_de_salida": "N/A",
+    "capacidad_del_cargador": "N/A",
+    "longitud_total": "N/A",
+    "modo_de_disparo": "N/A",
+    "sistema_blowback": "N/A",
+    "peso": "N/A",
+    "cañon_interno": "N/A",
+    "unidad_de_hop_up": "N/A",
+    "destacado": true
   }
+
 ]

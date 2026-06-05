@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Pasarela de Enlace | NEXUS AIRSOFT</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Estilos Globales -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Configuración Global y Lógica -->
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/cart.js" defer></script>
+    <script src="assets/js/scroll-animations.js" defer></script>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-tertiary selection:text-on-tertiary overflow-x-hidden">
+    <div class="noise-overlay fixed inset-0 pointer-events-none z-[100]"></div>
+    
+    <!-- Barra de Navegación Principal (inyectada por JS) -->
+    <header id="main-header"></header>
+
+    <div class="flex flex-col min-h-screen">
+        <main class="flex-grow pt-32 pb-20 px-8 max-w-7xl mx-auto w-full">
+            
+            <!-- =========================================================
+                 CABECERA (Hero Section)
+                 ========================================================= -->
+            <header class="mb-12 border-l-4 border-primary pl-6">
+                <h1 class="font-headline text-5xl md:text-7xl font-black text-on-surface uppercase tracking-tighter">ENLACE SEGURO</h1>
+                <p class="text-outline uppercase tracking-[0.2em] text-[10px] font-black mt-2">Protocolo de adquisición cifrado</p>
+            </header>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+                
+                <!-- =========================================================
+                     FORMULARIO DE DATOS (Izquierda)
+                     Recopila información del operador y datos financieros
+                     ========================================================= -->
+                <div class="lg:col-span-8 space-y-12 animate-fade-in">
+                    
+                    <!-- FASE 1: Operador -->
+                    <div class="bg-surface-container-low p-8 md:p-10 border border-outline-variant/10 reveal-3d">
+                        <div class="flex items-center gap-4 mb-8">
+                            <span class="w-8 h-8 rounded-full bg-primary/20 text-primary flex items-center justify-center font-black font-headline">1</span>
+                            <h2 class="font-headline text-2xl uppercase tracking-widest text-on-surface">Coordenadas de Despliegue</h2>
+                        </div>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="text-[10px] text-outline uppercase font-black tracking-[0.2em]">Nombre del Operador</label>
+                                <input type="text" placeholder="GHOST" class="w-full bg-surface-container-high border border-outline-variant/30 focus:border-primary p-4 text-sm text-on-surface outline-none transition-colors font-mono">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-[10px] text-outline uppercase font-black tracking-[0.2em]">Apellidos</label>
+                                <input type="text" placeholder="RILEY" class="w-full bg-surface-container-high border border-outline-variant/30 focus:border-primary p-4 text-sm text-on-surface outline-none transition-colors font-mono">
+                            </div>
+                            <div class="space-y-2 md:col-span-2">
+                                <label class="text-[10px] text-outline uppercase font-black tracking-[0.2em]">Sector (Dirección)</label>
+                                <input type="text" placeholder="BASE ALPHA, SECTOR 7" class="w-full bg-surface-container-high border border-outline-variant/30 focus:border-primary p-4 text-sm text-on-surface outline-none transition-colors font-mono">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-[10px] text-outline uppercase font-black tracking-[0.2em]">Ciudad</label>
+                                <input type="text" placeholder="NUEVA TIERRA" class="w-full bg-surface-container-high border border-outline-variant/30 focus:border-primary p-4 text-sm text-on-surface outline-none transition-colors font-mono">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-[10px] text-outline uppercase font-black tracking-[0.2em]">Código Postal</label>
+                                <input type="text" placeholder="10010" class="w-full bg-surface-container-high border border-outline-variant/30 focus:border-primary p-4 text-sm text-on-surface outline-none transition-colors font-mono">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FASE 2: Pago -->
+                    <div class="bg-surface-container-low p-8 md:p-10 border border-outline-variant/10 reveal-3d" style="animation-delay: 100ms;">
+                        <div class="flex items-center gap-4 mb-8">
+                            <span class="w-8 h-8 rounded-full bg-primary/20 text-primary flex items-center justify-center font-black font-headline">2</span>
+                            <h2 class="font-headline text-2xl uppercase tracking-widest text-on-surface">Enlace Financiero</h2>
+                        </div>
+                        
+                        <div class="mb-8 p-4 bg-surface-container-highest border border-primary/20 flex items-center justify-between rounded">
+                            <div class="flex items-center gap-3 text-primary">
+                                <span class="material-symbols-outlined animate-pulse">lock</span>
+                                <span class="text-[10px] font-black uppercase tracking-widest">Pago 100% Seguro</span>
+                            </div>
+                            <div class="flex gap-2 opacity-50">
+                                <span class="material-symbols-outlined">credit_card</span>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 relative">
+                            <div class="space-y-2 md:col-span-2">
+                                <label class="text-[10px] text-outline uppercase font-black tracking-[0.2em]">Nombre en la Tarjeta</label>
+                                <input type="text" placeholder="TITULAR" class="w-full bg-surface-container-high border border-outline-variant/30 focus:border-primary p-4 text-sm text-on-surface outline-none transition-colors font-mono tracking-widest">
+                            </div>
+                            <div class="space-y-2 md:col-span-2">
+                                <label class="text-[10px] text-outline uppercase font-black tracking-[0.2em]">Número de Tarjeta</label>
+                                <div class="relative">
+                                    <input type="text" id="cc-number" placeholder="0000 0000 0000 0000" maxlength="19" class="w-full bg-surface-container-high border border-outline-variant/30 focus:border-primary p-4 pl-12 text-sm text-on-surface outline-none transition-colors font-mono tracking-widest">
+                                    <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline/50">credit_card</span>
+                                </div>
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-[10px] text-outline uppercase font-black tracking-[0.2em]">Expiración</label>
+                                <input type="text" id="cc-exp" placeholder="MM/YY" maxlength="5" class="w-full bg-surface-container-high border border-outline-variant/30 focus:border-primary p-4 text-sm text-on-surface outline-none transition-colors font-mono tracking-widest">
+                            </div>
+                            <div class="space-y-2 relative">
+                                <label class="text-[10px] text-outline uppercase font-black tracking-[0.2em] flex items-center justify-between">
+                                    Código CVC
+                                    <span class="material-symbols-outlined text-[14px] text-outline cursor-help" title="3 o 4 dígitos en la parte trasera">info</span>
+                                </label>
+                                <input type="text" placeholder="***" maxlength="3" class="w-full bg-surface-container-high border border-outline-variant/30 focus:border-primary p-4 text-sm text-on-surface outline-none transition-colors font-mono tracking-widest">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- =========================================================
+                     RESUMEN DE LOGÍSTICA (Derecha)
+                     Visualiza los items finales y el total a pagar
+                     ========================================================= -->
+                <div class="lg:col-span-4 h-fit sticky top-32 reveal-3d" style="animation-delay: 200ms;">
+                    <div class="bg-surface-container p-10 border border-outline-variant/10 relative overflow-hidden shadow-2xl">
+                        <!-- Technical Accent -->
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 -rotate-45 translate-x-12 -translate-y-12"></div>
+                        
+                        <h2 class="font-headline font-black text-2xl uppercase mb-8 tracking-tight border-b border-outline-variant/20 pb-4">
+                            Logística de Misión
+                        </h2>
+
+                        <div id="checkout-summary" class="space-y-4 mb-8 max-h-60 overflow-y-auto pr-2 custom-scrollbar">
+                            <!-- Inyectado por JS -->
+                        </div>
+
+                        <div class="space-y-4 mb-10 border-t border-outline-variant/20 pt-6">
+                            <div class="flex justify-between items-center text-on-surface-variant font-headline text-xs font-bold uppercase tracking-widest">
+                                <span class="text-outline">Subtotal</span>
+                                <span id="checkout-subtotal" class="text-on-surface">0.00€</span>
+                            </div>
+                            <div class="flex justify-between items-center text-on-surface-variant font-headline text-xs font-bold uppercase tracking-widest">
+                                <span class="text-outline">Tasa de Despliegue</span>
+                                <span class="text-primary">0.00€</span>
+                            </div>
+                            <div class="flex justify-between items-end mt-4">
+                                <span class="font-headline font-black text-[10px] text-outline uppercase tracking-[0.3em]">Total Requerido</span>
+                                <span id="checkout-total" class="font-headline font-black text-4xl text-on-surface tracking-tighter text-primary">0.00€</span>
+                            </div>
+                        </div>
+
+                        <button id="btn-ejecutar" onclick="procesarPago()" class="w-full bg-tertiary text-on-tertiary py-6 font-headline font-black uppercase tracking-[0.2em] text-sm hover:brightness-110 active:scale-95 transition-all flex items-center justify-center gap-3 tactical-bracket shadow-lg shadow-tertiary/20 relative overflow-hidden group">
+                            <span class="absolute inset-0 bg-white/20 -translate-x-full group-hover:animate-shimmer transition-all duration-1000 ease-in-out"></span>
+                            <span class="material-symbols-outlined z-10">rocket_launch</span>
+                            <span class="z-10">EJECUTAR TRANSACCIÓN</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Pie de Página (inyectado por JS) -->
+        <footer id="main-footer"></footer>
+    </div>
+
+    <!-- =========================================================
+         MODAL DE PROCESAMIENTO
+         Animación mostrada al confirmar el pago
+         ========================================================= -->
+    <div id="processing-modal" class="fixed inset-0 z-[300] hidden items-center justify-center p-6">
+        <div class="absolute inset-0 bg-background/95 backdrop-blur-2xl"></div>
+        <div class="relative max-w-lg w-full text-center flex flex-col items-center gap-8 p-12 border border-primary/30 bg-surface-container-lowest/50 shadow-[0_0_50px_rgba(194,202,175,0.1)] scanline-effect">
+            <!-- HUD Scanner -->
+            <div class="w-32 h-32 relative flex items-center justify-center">
+                <div class="absolute inset-0 border-4 border-primary/20 rounded-full border-t-primary animate-spin"></div>
+                <div class="absolute inset-2 border-4 border-secondary/20 rounded-full border-b-secondary animate-spin" style="animation-direction: reverse; animation-duration: 2s;"></div>
+                <span class="material-symbols-outlined text-primary text-4xl animate-pulse">enhanced_encryption</span>
+            </div>
+            
+            <div class="space-y-4">
+                <h2 id="processing-title" class="font-headline text-3xl font-black text-primary tracking-tighter uppercase glitch-hover">VALIDANDO CREDENCIALES</h2>
+                <p id="processing-desc" class="text-outline text-xs font-mono tracking-widest uppercase">Estableciendo enlace seguro con el mando central...</p>
+            </div>
+            
+            <div class="w-full h-2 bg-surface-container-highest mt-4 overflow-hidden relative">
+                <div id="processing-bar" class="absolute left-0 top-0 h-full bg-primary w-0 transition-all duration-[3000ms] ease-out"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const cart = JSON.parse(localStorage.getItem('nexus_cart')) || [];
+            if (cart.length === 0) {
+                window.location.href = 'carrito.html';
+                return;
+            }
+
+            const summaryContainer = document.getElementById('checkout-summary');
+            let total = 0;
+            
+            let html = '';
+            cart.forEach(item => {
+                total += item.precio * item.quantity;
+                html += `
+                    <div class="flex items-center gap-4 py-2 border-b border-white/5 last:border-0 hover:bg-white/5 transition-colors p-2 rounded">
+                        <img src="${item.imagen}" class="w-12 h-12 object-contain bg-surface-container-high p-1 border border-white/10" alt="${item.nombre}">
+                        <div class="flex-grow">
+                            <p class="text-[9px] font-black uppercase tracking-wider text-outline mb-0.5">${item.categoria}</p>
+                            <p class="text-xs font-bold text-on-surface uppercase line-clamp-1">${item.nombre}</p>
+                        </div>
+                        <div class="text-right shrink-0">
+                            <p class="text-[10px] text-outline font-bold">x${item.quantity}</p>
+                            <p class="text-sm font-black text-secondary font-headline">${(item.precio * item.quantity).toFixed(2)}€</p>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            summaryContainer.innerHTML = html;
+            document.getElementById('checkout-subtotal').textContent = `${total.toFixed(2)}€`;
+            document.getElementById('checkout-total').textContent = `${total.toFixed(2)}€`;
+            
+            if (window.refreshScrollAnimations) {
+                window.refreshScrollAnimations();
+            }
+
+            // Formateo de Tarjeta de Crédito
+            const ccNumber = document.getElementById('cc-number');
+            if (ccNumber) {
+                ccNumber.addEventListener('input', function(e) {
+                    let value = e.target.value.replace(/\D/g, '');
+                    if (value.length > 16) value = value.slice(0, 16);
+                    let formatted = value.match(/.{1,4}/g)?.join(' ') || value;
+                    e.target.value = formatted;
+                });
+            }
+
+            // Formateo de Fecha de Expiración
+            const ccExp = document.getElementById('cc-exp');
+            if (ccExp) {
+                ccExp.addEventListener('input', function(e) {
+                    // Prevenir la eliminación de la barra cuando se borra
+                    if (e.inputType === 'deleteContentBackward') return;
+                    let value = e.target.value.replace(/\D/g, '');
+                    if (value.length > 4) value = value.slice(0, 4);
+                    if (value.length > 2) {
+                        e.target.value = value.slice(0, 2) + '/' + value.slice(2);
+                    } else {
+                        e.target.value = value;
+                    }
+                });
+            }
+        });
+
+        function procesarPago() {
+            const modal = document.getElementById('processing-modal');
+            const bar = document.getElementById('processing-bar');
+            const title = document.getElementById('processing-title');
+            const desc = document.getElementById('processing-desc');
+            const icon = modal.querySelector('.material-symbols-outlined');
+            
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            
+            // Simular progreso de la barra
+            setTimeout(() => { bar.style.width = '100%'; }, 100);
+            
+            // Simular finalización
+            setTimeout(() => {
+                title.textContent = "ENLACE ESTABLECIDO";
+                desc.textContent = "Transacción verificada. Equipo en preparación.";
+                title.classList.replace('text-primary', 'text-tertiary');
+                bar.classList.replace('bg-primary', 'bg-tertiary');
+                icon.textContent = "check_circle";
+                icon.classList.replace('text-primary', 'text-tertiary');
+                
+                // Vaciar carrito
+                localStorage.removeItem('nexus_cart');
+                
+                // Efecto de notificación global en cart
+                window.dispatchEvent(new Event('cartUpdated'));
+                
+                // Redirigir a inicio después de confirmación visual
+                setTimeout(() => {
+                    window.location.href = 'index.html'; 
+                }, 2000);
+            }, 3000);
+        }
+    </script>
+</body>
+</html>

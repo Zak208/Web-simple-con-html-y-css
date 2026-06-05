@@ -6,15 +6,25 @@
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title>Guías | NEXUS AIRSOFT</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Estilos Globales -->
     <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Configuración Global y Lógica -->
+    <script src="assets/js/utils.js"></script>
     <script src="assets/js/main.js"></script>
     <script src="assets/js/cart.js" defer></script>
+    <script src="assets/js/scroll-animations.js" defer></script>
 </head>
 
 <body class="bg-background text-on-background font-body selection:bg-tertiary">
-    <div id="main-header"></div>
+    <!-- Barra de Navegación Principal (inyectada por JS) -->
+    <header id="main-header"></header>
 
     <main class="min-h-screen pt-40 pb-20 px-8 max-w-7xl mx-auto">
+        
+        <!-- =========================================================
+             CABECERA (Hero Section)
+             ========================================================= -->
         <header class="mb-16 border-l-4 border-primary pl-6">
             <h1
                 class="font-headline text-5xl md:text-8xl font-black text-on-surface uppercase tracking-tighter leading-none mb-2">
@@ -23,7 +33,9 @@
                 y manuales de campo</p>
         </header>
 
-        <!-- Featured Guide -->
+        <!-- =========================================================
+             GUÍA DESTACADA (Featured Guide)
+             ========================================================= -->
         <section class="mb-20">
             <div
                 class="bg-surface-container-high border border-primary/20 p-10 flex flex-col lg:flex-row gap-12 items-center relative overflow-hidden group">
@@ -52,14 +64,18 @@
             </div>
         </section>
 
-        <!-- Guide Categories Grid -->
+        <!-- =========================================================
+             CUADRÍCULA DE CATEGORÍAS (Guide Categories Grid)
+             Listado de manuales y protocolos por sección
+             ========================================================= -->
         <h2 class="font-headline font-black text-xl uppercase tracking-widest mb-10 flex items-center gap-4">
             <span class="w-12 h-px bg-outline-variant"></span>
             MANUALES POR SECTOR
         </h2>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <!-- GBB Maintenance -->
+            
+            <!-- Manual: Mantenimiento GBB -->
             <div
                 class="bg-surface-container p-8 border border-outline-variant/10 group hover:border-primary/50 transition-all flex flex-col h-full">
                 <div class="flex justify-between items-start mb-8">
@@ -76,7 +92,7 @@
                 </div>
             </div>
 
-            <!-- AEG Upgrades -->
+            <!-- Manual: Upgrades AEG -->
             <div
                 class="bg-surface-container p-8 border border-outline-variant/10 group hover:border-primary/50 transition-all flex flex-col h-full">
                 <div class="flex justify-between items-start mb-8">
@@ -93,7 +109,7 @@
                 </div>
             </div>
 
-            <!-- Radio Comms -->
+            <!-- Manual: Comunicaciones Radio -->
             <div
                 class="bg-surface-container p-8 border border-outline-variant/10 group hover:border-primary/50 transition-all flex flex-col h-full">
                 <div class="flex justify-between items-start mb-8">
@@ -110,7 +126,7 @@
                 </div>
             </div>
 
-            <!-- Tactical Camo -->
+            <!-- Manual: Camuflaje Táctico -->
             <div
                 class="bg-surface-container p-8 border border-outline-variant/10 group hover:border-primary/50 transition-all flex flex-col h-full">
                 <div class="flex justify-between items-start mb-8">
@@ -127,7 +143,7 @@
                 </div>
             </div>
 
-            <!-- Field Safety -->
+            <!-- Manual: Seguridad en Campo -->
             <div
                 class="bg-surface-container p-8 border border-outline-variant/10 group hover:border-primary/50 transition-all flex flex-col h-full">
                 <div class="flex justify-between items-start mb-8">
@@ -144,7 +160,7 @@
                 </div>
             </div>
 
-            <!-- LiPo Care -->
+            <!-- Manual: Cuidado Baterías LiPo -->
             <div
                 class="bg-surface-container p-8 border border-outline-variant/10 group hover:border-primary/50 transition-all flex flex-col h-full">
                 <div class="flex justify-between items-start mb-8">
@@ -162,7 +178,9 @@
             </div>
         </div>
 
-        <!-- Support Shortcut -->
+        <!-- =========================================================
+             ACCESO DIRECTO A SOPORTE TÉCNICO (Support Shortcut)
+             ========================================================= -->
         <section class="mt-32 border-t border-outline-variant/10 pt-20">
             <div class="max-w-3xl">
                 <h2 class="font-headline font-black text-3xl uppercase tracking-tighter mb-6">Asistencia de Grado Armero
@@ -180,7 +198,8 @@
         </section>
     </main>
 
-    <div id="main-footer"></div>
+    <!-- Pie de Página (inyectado por JS) -->
+    <footer id="main-footer"></footer>
 </body>
 
 </html>

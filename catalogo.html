@@ -2,128 +2,172 @@
 <html class="dark" lang="es">
 
 <head>
-  <meta charset="utf-8" />
-  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-  <title>Catálogo | NEXUS AIRSOFT</title>
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <link rel="stylesheet" href="assets/css/style.css">
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Catálogo | NEXUS AIRSOFT</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
 
-  <script src="assets/js/main.js"></script>
-  <script src="assets/js/cart.js" defer></script>
-  <script src="assets/js/products.js" defer></script>
-  <script src="assets/js/wishlist.js" defer></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/cart.js" defer></script>
+    <script src="assets/js/scroll-animations.js" defer></script>
+    <script src="assets/js/products.js" defer></script>
+    <script src="assets/js/wishlist.js" defer></script>
+
 </head>
 
-<body
-  class="bg-background text-on-background font-body selection:bg-tertiary selection:text-on-tertiary flex flex-col min-h-screen">
-  <div class="noise-overlay fixed inset-0 pointer-events-none z-[100]"></div>
+<body class="bg-background text-on-background font-body selection:bg-tertiary selection:text-on-tertiary flex flex-col min-h-screen overflow-x-hidden">
+    <div class="noise-overlay fixed inset-0 pointer-events-none z-[100]"></div>
 
-  <div id="main-header"></div>
+    <!-- Vertical Scroll Progress HUD -->
+    <div class="fixed left-4 top-1/2 -translate-y-1/2 w-[2px] h-32 bg-outline-variant/30 z-[110] hidden md:block">
+        <div id="scroll-progress-hud" class="w-full bg-primary transition-all duration-100 ease-out"></div>
+        <div class="absolute -top-6 left-1/2 -translate-x-1/2 font-label text-[8px] text-primary/50 tracking-widest uppercase vertical-text">Signal</div>
+        <div class="absolute -bottom-6 left-1/2 -translate-x-1/2 font-label text-[8px] text-primary/50 tracking-widest uppercase vertical-text">Range</div>
+    </div>
 
-  <main class="pt-20 min-h-screen flex flex-col lg:flex-row flex-grow">
-    <!-- Filtros laterales -->
-    <aside
-      class="w-full lg:w-80 bg-surface-container-low border-r border-outline-variant/10 p-10 lg:h-[calc(100vh-5rem)] lg:sticky lg:top-20 overflow-y-auto">
-      <div class="space-y-12">
-        <div class="flex items-center justify-between border-b border-outline-variant/10 pb-4">
-          <h2 class="font-headline font-black text-xl tracking-tighter text-primary uppercase">Filtros Tácticos</h2>
-          <span class="material-symbols-outlined text-outline">tune</span>
-        </div>
+    <header id="main-header"></header>
 
-        <!-- Categoría -->
-        <div class="space-y-6">
-          <label class="block font-black text-[10px] tracking-[0.2em] text-outline uppercase">Categoría de
-            Armamento</label>
-          <div class="flex flex-col gap-4">
-            <label class="flex items-center gap-3 cursor-pointer group">
-              <input type="checkbox"
-                class="w-5 h-5 bg-surface-container-highest border-0 focus:ring-primary/20 text-primary rounded-none">
-              <span
-                class="text-xs font-bold uppercase tracking-widest text-on-surface-variant group-hover:text-primary transition-colors">Fusiles</span>
-            </label>
-            <label class="flex items-center gap-3 cursor-pointer group">
-              <input type="checkbox"
-                class="w-5 h-5 bg-surface-container-highest border-0 focus:ring-primary/20 text-primary rounded-none">
-              <span
-                class="text-xs font-bold uppercase tracking-widest text-on-surface-variant group-hover:text-primary transition-colors">Pistolas</span>
-            </label>
-            <label class="flex items-center gap-3 cursor-pointer group">
-              <input type="checkbox"
-                class="w-5 h-5 bg-surface-container-highest border-0 focus:ring-primary/20 text-primary rounded-none">
-              <span
-                class="text-xs font-bold uppercase tracking-widest text-on-surface-variant group-hover:text-primary transition-colors">Equipamiento</span>
-            </label>
-            <label class="flex items-center gap-3 cursor-pointer group">
-              <input type="checkbox"
-                class="w-5 h-5 bg-surface-container-highest border-0 focus:ring-primary/20 text-primary rounded-none">
-              <span
-                class="text-xs font-bold uppercase tracking-widest text-on-surface-variant group-hover:text-primary transition-colors">Protección</span>
-            </label>
-            <label class="flex items-center gap-3 cursor-pointer group">
-              <input type="checkbox"
-                class="w-5 h-5 bg-surface-container-highest border-0 focus:ring-primary/20 text-primary rounded-none">
-              <span
-                class="text-xs font-bold uppercase tracking-widest text-on-surface-variant group-hover:text-primary transition-colors">Accesorios</span>
-            </label>
-          </div>
-        </div>
+    <main class="pt-20 min-h-screen flex flex-col lg:flex-row flex-grow">
+        <!-- =========================================================
+             BARRA LATERAL DE FILTROS (Terminal Interface)
+             Contiene los checkboxes y sliders para filtrar productos
+             ========================================================= -->
+        <aside class="w-full lg:w-80 bg-surface-container-low border-r border-outline-variant/10 p-10 lg:h-[calc(100vh-5rem)] lg:sticky lg:top-20 overflow-y-auto terminal-sidebar">
+            <div class="relative z-10 space-y-12">
+                <div class="flex items-center justify-between border-b border-outline-variant/10 pb-4 reveal-3d">
+                    <h2 class="font-headline font-black text-xl tracking-tighter text-primary uppercase">Filtros Tácticos</h2>
+                    <span class="material-symbols-outlined text-outline animate-pulse">tune</span>
+                </div>
 
-        <!-- Rango de Precios -->
-        <div class="space-y-6">
-          <div class="flex justify-between items-center">
-            <label class="block font-black text-[10px] tracking-[0.2em] text-outline uppercase">Presupuesto
-              Máximo</label>
-            <span id="price-display" class="text-xs font-mono font-black text-secondary">2000€</span>
-          </div>
-          <input type="range" min="0" max="2000" step="50" value="2000" id="price-range"
-            class="w-full h-1.5 bg-surface-container-highest appearance-none accent-secondary cursor-pointer">
-          <div class="flex justify-between text-[10px] font-bold text-outline uppercase tracking-wider">
-            <span>Min: 0€</span>
-            <span>Max: 2000€+</span>
-          </div>
-        </div>
+                <!-- Filtro de Categorías -->
+                <div class="space-y-6 animate-on-scroll">
+                    <label class="block font-black text-[10px] tracking-[0.2em] text-outline uppercase flex items-center gap-2">
+                        <span class="w-2 h-2 bg-primary"></span>
+                        Categoría de Armamento
+                    </label>
+                    <div class="flex flex-col gap-4">
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="checkbox" class="w-5 h-5 bg-surface-container-highest border-0 focus:ring-primary/20 text-primary rounded-none transition-all">
+                            <span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant group-hover:text-primary transition-colors">Pistolas</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="checkbox" class="w-5 h-5 bg-surface-container-highest border-0 focus:ring-primary/20 text-primary rounded-none transition-all">
+                            <span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant group-hover:text-primary transition-colors">Fusiles</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="checkbox" class="w-5 h-5 bg-surface-container-highest border-0 focus:ring-primary/20 text-primary rounded-none transition-all">
+                            <span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant group-hover:text-primary transition-colors">Accesorios</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="checkbox" class="w-5 h-5 bg-surface-container-highest border-0 focus:ring-primary/20 text-primary rounded-none transition-all">
+                            <span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant group-hover:text-primary transition-colors">Equipamiento</span>
+                        </label>
+                        <label class="flex items-center gap-3 cursor-pointer group">
+                            <input type="checkbox" class="w-5 h-5 bg-surface-container-highest border-0 focus:ring-primary/20 text-primary rounded-none transition-all">
+                            <span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant group-hover:text-primary transition-colors">Munición</span>
+                        </label>
+                    </div>
+                </div>
 
-        <div class="pt-8">
-          <button onclick="location.reload()"
-            class="w-full py-4 border border-outline-variant/30 text-[10px] font-black uppercase tracking-[0.2em] hover:bg-surface-container-high transition-all">Limpiar
-            Protocolos</button>
-        </div>
-      </div>
-    </aside>
+                <!-- Filtro de Rango de Precios -->
+                <div class="space-y-6 animate-on-scroll">
+                    <div class="flex justify-between items-center">
+                        <label class="block font-black text-[10px] tracking-[0.2em] text-outline uppercase flex items-center gap-2">
+                            <span class="w-2 h-2 bg-secondary"></span>
+                            Presupuesto Máximo
+                        </label>
+                        <span id="price-display" class="text-xs font-mono font-black text-secondary">2000€</span>
+                    </div>
+                    <input type="range" min="0" max="2000" step="50" value="2000" id="price-range"
+                        class="w-full h-1.5 bg-surface-container-highest appearance-none accent-secondary cursor-pointer">
+                    <div class="flex justify-between text-[10px] font-bold text-outline uppercase tracking-wider opacity-50">
+                        <span>Min: 0€</span>
+                        <span>Max: 2000€+</span>
+                    </div>
+                </div>
 
-    <!-- Área de Cuadrícula -->
-    <section class="flex-1 bg-background relative overflow-hidden">
-      <div class="relative z-10 p-12">
-        <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-8 mb-16">
-          <div class="border-l-4 border-primary pl-6">
-            <h1
-              class="font-headline text-5xl md:text-7xl font-black text-on-surface tracking-tighter uppercase leading-none">
-              Armería Global</h1>
-            <p id="product-count" class="text-xs font-bold text-outline mt-3 tracking-[0.2em] uppercase">Detectando
-              suministros...</p>
-          </div>
-          <div class="flex items-center gap-4 bg-surface-container-high/50 p-2 border border-outline-variant/10">
-            <span class="text-[10px] font-black text-outline uppercase tracking-widest ml-4">Prioridad:</span>
-            <select id="priority-select"
-              class="bg-transparent border-0 focus:ring-0 text-[10px] font-black uppercase text-on-surface cursor-pointer pr-10">
-              <option value="nuevo">Misión Crítica (Recientes)</option>
-              <option value="precio-asc">Menor Coste</option>
-              <option value="precio-desc">Mayor Coste</option>
-            </select>
-          </div>
-        </div>
+                <!-- Elemento Decorativo Táctico -->
+                <div class="pt-12 mt-12 border-t border-outline-variant/10 opacity-30">
+                    <div class="text-[8px] font-black font-label uppercase tracking-widest leading-loose">
+                        STATUS: ACTIVE<br>
+                        SIGNAL: ENCRYPTED<br>
+                        LINK: SECURE_ALPHA_9
+                    </div>
+                </div>
 
-        <div id="catalog-container" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-px bg-outline-variant/10">
-          <!-- Dinámico -->
-          <div class="h-96 bg-surface-container-low animate-pulse"></div>
-          <div class="h-96 bg-surface-container-low animate-pulse"></div>
-          <div class="h-96 bg-surface-container-low animate-pulse"></div>
-        </div>
-      </div>
-    </section>
-  </main>
+                <div class="pt-8">
+                    <button onclick="window.location.href = 'catalogo.html'"
+                        class="w-full py-4 border border-outline-variant/30 text-[10px] font-black uppercase tracking-[0.2em] hover:bg-primary hover:text-on-primary hover:border-primary transition-all tactical-bracket">
+                        Limpiar Protocolos
+                    </button>
+                </div>
+            </div>
+        </aside>
 
-  <div id="main-footer"></div>
+        <!-- =========================================================
+             ÁREA PRINCIPAL DEL CATÁLOGO (Blueprint UI)
+             Muestra la cabecera, controles de vista y la grilla de productos
+             ========================================================= -->
+        <section class="flex-1 bg-background relative overflow-hidden blueprint-pattern-fine">
+            
+            <!-- Línea de Escáner Láser de Radar (Efecto Visual) -->
+            <div id="radar-laser-sweep" class="absolute left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-primary to-transparent opacity-0 pointer-events-none z-20"></div>
+
+            <div class="relative z-10 p-8 md:p-16">
+                
+                <!-- Cabecera del Catálogo -->
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-8 mb-20 perspective-container">
+                    <div class="border-l-4 border-primary pl-8 reveal-3d">
+                        <span class="text-primary font-black text-[10px] uppercase tracking-[0.4em] mb-4 block">Manifesto de Carga</span>
+                        <h1 class="font-headline text-6xl md:text-8xl font-black text-on-surface tracking-tighter uppercase leading-none">
+                            Armería <span class="text-primary">Global</span>
+                        </h1>
+                        <p id="product-count" class="text-xs font-bold text-outline mt-6 tracking-[0.2em] uppercase flex items-center gap-3">
+                            <span class="w-1.5 h-1.5 bg-primary animate-pulse"></span>
+                            Detectando suministros en red...
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-4 reveal-3d-right">
+                        <!-- Selector de Prioridad -->
+                        <div class="flex items-center gap-4 bg-surface-container-high/40 backdrop-blur-md px-4 py-3 border border-outline-variant/10">
+                            <span class="text-[10px] font-black text-outline uppercase tracking-widest shrink-0">Prioridad de Enlace:</span>
+                            <select id="priority-select" class="tactical-select">
+                                <option value="nuevo">Misión Crítica (Recientes)</option>
+                                <option value="precio-asc">Presupuesto Bajo</option>
+                                <option value="precio-desc">Hardware Premium</option>
+                            </select>
+                        </div>
+
+                        <!-- Alternador de Vista Táctica (Layout Switcher) -->
+                        <div class="flex items-center bg-surface-container-high/40 backdrop-blur-md p-1 border border-outline-variant/10">
+                            <button id="view-grid-btn" class="w-10 h-10 flex items-center justify-center text-primary bg-primary/10 border border-primary/20 hover:bg-primary/20 transition-all" title="Vista de Rejilla">
+                                <span class="material-symbols-outlined text-sm">grid_view</span>
+                            </button>
+                            <button id="view-list-btn" class="w-10 h-10 flex items-center justify-center text-outline hover:text-primary transition-all" title="Vista de Manifiesto">
+                                <span class="material-symbols-outlined text-sm">format_list_bulleted</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cuadrícula de Productos (inyectada por JS) -->
+                <div id="catalog-container" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-8 reveal-cascade">
+                    <!-- Dinámico -->
+                    <div class="h-96 bg-surface-container-low/50 border border-outline-variant/10 animate-pulse"></div>
+                    <div class="h-96 bg-surface-container-low/50 border border-outline-variant/10 animate-pulse"></div>
+                    <div class="h-96 bg-surface-container-low/50 border border-outline-variant/10 animate-pulse"></div>
+                </div>
+            </div>
+
+            <!-- Detalle Decorativo Inferior (HUD Accent) -->
+            <div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary/20 to-transparent"></div>
+        </section>
+    </main>
+
+    <footer id="main-footer"></footer>
 </body>
 
 </html>

@@ -5,30 +5,47 @@
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>Lista de Deseos | NEXUS AIRSOFT</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Estilos Globales -->
     <link rel="stylesheet" href="assets/css/style.css">
     
+    <!-- Configuración Global y Lógica -->
+    <script src="assets/js/utils.js"></script>
     <script src="assets/js/main.js"></script>
     <script src="assets/js/cart.js" defer></script>
+    <script src="assets/js/scroll-animations.js" defer></script>
     <script src="assets/js/products.js" defer></script>
     <script src="assets/js/wishlist.js" defer></script>
+
 </head>
 
 <body class="bg-background text-on-background font-body selection:bg-tertiary">
     <div class="noise-overlay fixed inset-0 pointer-events-none z-[100]"></div>
-    <div id="main-header"></div>
+    <!-- Barra de Navegación Principal (inyectada por JS) -->
+    <header id="main-header"></header>
 
     <div class="flex flex-col min-h-screen">
         <main class="flex-grow pt-32 pb-20 px-8 max-w-7xl mx-auto w-full">
+            
+            <!-- =========================================================
+                 CABECERA (Hero Section)
+                 ========================================================= -->
             <header class="mb-12 border-l-4 border-primary pl-6">
                 <h1 class="font-headline text-5xl md:text-7xl font-black text-on-surface uppercase tracking-tighter">LISTA DE DESEOS</h1>
                 <p class="text-outline uppercase tracking-[0.2em] text-[10px] font-black mt-2">Equipamiento reservado para futura adquisición</p>
             </header>
             
+            <!-- =========================================================
+                 ARTÍCULOS GUARDADOS (Contenedor Dinámico)
+                 Grid donde el JS inyectará los productos de la lista
+                 ========================================================= -->
             <div id="wishlist-items" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-px bg-outline-variant/10">
                 <!-- Inyectado por wishlist.js -->
             </div>
 
-            <!-- Wishlist Summary Bar -->
+            <!-- =========================================================
+                 RESUMEN DE ADQUISICIÓN (Wishlist Summary Bar)
+                 Muestra el coste total estimado y permite pasarlo al carrito
+                 ========================================================= -->
             <div id="wishlist-summary" class="mt-16 bg-surface-container p-8 border border-outline-variant/10 hidden animate-slide-up">
                 <div class="flex flex-col md:flex-row justify-between items-center gap-8">
                     <div class="flex flex-col gap-2 text-center md:text-left">
@@ -46,7 +63,8 @@
             </div>
         </main>
 
-        <div id="main-footer"></div>
+        <!-- Pie de Página (inyectado por JS) -->
+        <footer id="main-footer"></footer>
     </div>
 
     <script>

@@ -6,49 +6,64 @@
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title>Envíos | NEXUS AIRSOFT</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Estilos Globales -->
     <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Configuración Global y Lógica -->
+    <script src="assets/js/utils.js"></script>
     <script src="assets/js/main.js"></script>
     <script src="assets/js/cart.js" defer></script>
+    <script src="assets/js/scroll-animations.js" defer></script>
 </head>
 
 <body class="bg-background text-on-background font-body selection:bg-tertiary">
-    <div id="main-header"></div>
+    <!-- Barra de Navegación Principal (inyectada por JS) -->
+    <header id="main-header"></header>
 
     <main class="min-h-screen pt-32 pb-20 px-8 max-w-7xl mx-auto">
-        <header class="mb-16 border-l-4 border-tertiary pl-6">
+        
+        <!-- =========================================================
+             CABECERA (Hero Section)
+             ========================================================= -->
+        <header class="mb-16 border-l-4 border-tertiary pl-6 reveal-3d-left">
             <h1 class="font-headline text-5xl md:text-7xl font-black text-on-surface uppercase tracking-tighter">
                 LOGÍSTICA DE ENVÍO</h1>
-            <p class="text-outline uppercase tracking-[0.2em] text-[10px] font-black mt-2">Protocolos de despliegue y
+            <p class="text-outline uppercase tracking-[0.2em] text-[10px] font-black mt-2 hud-typing">Protocolos de despliegue y
                 transporte de suministros</p>
         </header>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div class="bg-surface-container p-8 border border-outline-variant/10">
-                <span class="material-symbols-outlined text-primary text-4xl mb-6">local_shipping</span>
-                <h2 class="font-headline font-black text-xl uppercase mb-4">Nacional (Península)</h2>
+        <!-- =========================================================
+             OPCIONES DE ENVÍO (Shipping Grid)
+             ========================================================= -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 perspective-container stagger-container">
+            <div class="bg-surface-container p-8 border border-outline-variant/10 tilt-3d reveal-3d">
+                <span class="material-symbols-outlined text-primary text-4xl mb-6 z-depth-2">local_shipping</span>
+                <h2 class="font-headline font-black text-xl uppercase mb-4 z-depth-1">Nacional (Península)</h2>
                 <p class="text-on-surface-variant text-sm leading-relaxed mb-6">Entrega en 24/48 horas para todo el
                     territorio peninsular mediante nuestra red de transporte táctico.</p>
                 <p class="font-headline font-black text-2xl text-on-surface">8.50€</p>
                 <p class="text-[10px] text-outline uppercase mt-2">Gratis en pedidos > 150€</p>
             </div>
 
-            <div class="bg-surface-container p-8 border border-outline-variant/10">
-                <span class="material-symbols-outlined text-primary text-4xl mb-6">public</span>
-                <h2 class="font-headline font-black text-xl uppercase mb-4">Islas y Europa</h2>
+            <div class="bg-surface-container p-8 border border-outline-variant/10 tilt-3d reveal-3d">
+                <span class="material-symbols-outlined text-primary text-4xl mb-6 z-depth-2">public</span>
+                <h2 class="font-headline font-black text-xl uppercase mb-4 z-depth-1">Islas y Europa</h2>
                 <p class="text-on-surface-variant text-sm leading-relaxed mb-6">Envío a Baleares, Canarias y Europa
                     continental. Tiempos estimados de 3 a 7 días hábiles.</p>
                 <p class="font-headline font-black text-2xl text-on-surface">14.90€</p>
             </div>
 
-            <div class="bg-surface-container p-8 border border-outline-variant/10">
-                <span class="material-symbols-outlined text-primary text-4xl mb-6">inventory_2</span>
-                <h2 class="font-headline font-black text-xl uppercase mb-4">Embalaje Seguro</h2>
+            <div class="bg-surface-container p-8 border border-outline-variant/10 tilt-3d reveal-3d">
+                <span class="material-symbols-outlined text-primary text-4xl mb-6 z-depth-2">inventory_2</span>
+                <h2 class="font-headline font-black text-xl uppercase mb-4 z-depth-1">Embalaje Seguro</h2>
                 <p class="text-on-surface-variant text-sm leading-relaxed">Todo el armamento se envía en cajas discretas
                     y reforzadas para garantizar la integridad mecánica y la privacidad del operador.</p>
             </div>
         </div>
 
-        <!-- Nuevas Secciones -->
+        <!-- =========================================================
+             INFORMACIÓN ADICIONAL (Protocolos y Políticas)
+             ========================================================= -->
         <div class="mt-20 space-y-20">
             <section class="max-w-4xl">
                 <div class="flex items-center gap-4 mb-8">
@@ -104,7 +119,8 @@
         </div>
     </main>
 
-    <div id="main-footer"></div>
+    <!-- Pie de Página (inyectado por JS) -->
+    <footer id="main-footer"></footer>
 </body>
 
 </html>
